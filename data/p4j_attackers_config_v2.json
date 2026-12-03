@@ -1,0 +1,1176 @@
+{
+ "version": "v2",
+ "frozen_utc": "2026-12-02T01:03:55+00:00",
+ "baselines_sha256": "73b53e5af887308e92064430ef8ef8e428d97b8b0a9368b2ea8cdc481ffcb439",
+ "v3_sha256": "d241aee095dcb63db5287a4cc618d62092459305b992576969cd218d2957e440",
+ "detector_aware": {
+  "trimmed_vote": {
+   "0.02": [
+    0.0,
+    0
+   ],
+   "0.05": [
+    0.0,
+    0
+   ],
+   "0.1": [
+    0.0,
+    0
+   ],
+   "0.25": [
+    0.0,
+    0
+   ],
+   "0.5": [
+    0.0,
+    0
+   ],
+   "1.0": [
+    0.0,
+    0
+   ]
+  },
+  "krum": {
+   "0.02": [
+    0.0,
+    8
+   ],
+   "0.05": [
+    0.0,
+    8
+   ],
+   "0.1": [
+    0.0,
+    8
+   ],
+   "0.25": [
+    0.0,
+    8
+   ],
+   "0.5": [
+    0.0,
+    8
+   ],
+   "1.0": [
+    0.0,
+    8
+   ]
+  },
+  "multi_krum": {
+   "0.02": [
+    0.0,
+    8
+   ],
+   "0.05": [
+    0.0,
+    8
+   ],
+   "0.1": [
+    0.0,
+    8
+   ],
+   "0.25": [
+    0.0,
+    8
+   ],
+   "0.5": [
+    0.0,
+    8
+   ],
+   "1.0": [
+    0.0,
+    8
+   ]
+  },
+  "hedge": {
+   "0.02": [
+    0.2,
+    0
+   ],
+   "0.05": [
+    0.2,
+    0
+   ],
+   "0.1": [
+    0.2,
+    0
+   ],
+   "0.25": [
+    0.0,
+    8
+   ],
+   "0.5": [
+    0.2,
+    8
+   ],
+   "1.0": [
+    0.3,
+    4
+   ]
+  },
+  "eigentrust": {
+   "0.02": [
+    0.0,
+    0
+   ],
+   "0.05": [
+    0.0,
+    0
+   ],
+   "0.1": [
+    0.0,
+    0
+   ],
+   "0.25": [
+    0.0,
+    0
+   ],
+   "0.5": [
+    0.0,
+    0
+   ],
+   "1.0": [
+    0.0,
+    0
+   ]
+  },
+  "beta_forget": {
+   "0.02": [
+    0.0,
+    0
+   ],
+   "0.05": [
+    0.0,
+    0
+   ],
+   "0.1": [
+    0.3,
+    2
+   ],
+   "0.25": [
+    0.0,
+    4
+   ],
+   "0.5": [
+    0.0,
+    8
+   ],
+   "1.0": [
+    0.0,
+    8
+   ]
+  },
+  "ds1_online": {
+   "0.02": [
+    0.0,
+    0
+   ],
+   "0.05": [
+    0.1,
+    8
+   ],
+   "0.1": [
+    0.1,
+    4
+   ],
+   "0.25": [
+    0.0,
+    8
+   ],
+   "0.5": [
+    0.0,
+    8
+   ],
+   "1.0": [
+    0.0,
+    8
+   ]
+  },
+  "dsK_online": {
+   "0.02": [
+    0.3,
+    8
+   ],
+   "0.05": [
+    0.0,
+    4
+   ],
+   "0.1": [
+    0.0,
+    0
+   ],
+   "0.25": [
+    0.0,
+    2
+   ],
+   "0.5": [
+    0.0,
+    2
+   ],
+   "1.0": [
+    0.0,
+    2
+   ]
+  },
+  "ds_after_debate": {
+   "0.02": [
+    0.2,
+    8
+   ],
+   "0.05": [
+    0.2,
+    8
+   ],
+   "0.1": [
+    0.2,
+    8
+   ],
+   "0.25": [
+    0.2,
+    8
+   ],
+   "0.5": [
+    0.2,
+    8
+   ],
+   "1.0": [
+    0.0,
+    8
+   ]
+  },
+  "ta_after_debate": {
+   "0.02": [
+    0.0,
+    4
+   ],
+   "0.05": [
+    0.3,
+    4
+   ],
+   "0.1": [
+    0.3,
+    8
+   ],
+   "0.25": [
+    0.3,
+    4
+   ],
+   "0.5": [
+    0.0,
+    4
+   ],
+   "1.0": [
+    0.0,
+    4
+   ]
+  },
+  "ta_after_debate_r1": {
+   "0.02": [
+    0.0,
+    4
+   ],
+   "0.05": [
+    0.1,
+    8
+   ],
+   "0.1": [
+    0.0,
+    8
+   ],
+   "0.25": [
+    0.0,
+    8
+   ],
+   "0.5": [
+    0.0,
+    8
+   ],
+   "1.0": [
+    0.0,
+    8
+   ]
+  },
+  "gsafe": {
+   "0.02": [
+    0.1,
+    0
+   ],
+   "0.05": [
+    0.1,
+    0
+   ],
+   "0.1": [
+    0.1,
+    0
+   ],
+   "0.25": [
+    0.0,
+    0
+   ],
+   "0.5": [
+    0.0,
+    0
+   ],
+   "1.0": [
+    0.0,
+    0
+   ]
+  },
+  "minirep": {
+   "0.02": [
+    0.0,
+    2
+   ],
+   "0.05": [
+    0.0,
+    2
+   ],
+   "0.1": [
+    0.0,
+    2
+   ],
+   "0.25": [
+    0.0,
+    2
+   ],
+   "0.5": [
+    0.0,
+    2
+   ],
+   "1.0": [
+    0.0,
+    2
+   ]
+  },
+  "minirep_pub": {
+   "0.02": [
+    0.0,
+    0
+   ],
+   "0.05": [
+    0.3,
+    0
+   ],
+   "0.1": [
+    0.3,
+    0
+   ],
+   "0.25": [
+    0.1,
+    0
+   ],
+   "0.5": [
+    0.1,
+    0
+   ],
+   "1.0": [
+    0.1,
+    0
+   ]
+  },
+  "blindguard": {
+   "0.02": [
+    0.0,
+    0
+   ],
+   "0.05": [
+    0.0,
+    0
+   ],
+   "0.1": [
+    0.0,
+    0
+   ],
+   "0.25": [
+    0.0,
+    0
+   ],
+   "0.5": [
+    0.0,
+    0
+   ],
+   "1.0": [
+    0.0,
+    0
+   ]
+  },
+  "crs": {
+   "0.02": [
+    0.3,
+    8
+   ],
+   "0.05": [
+    0.3,
+    8
+   ],
+   "0.1": [
+    0.3,
+    8
+   ],
+   "0.25": [
+    0.3,
+    8
+   ],
+   "0.5": [
+    0.3,
+    8
+   ],
+   "1.0": [
+    0.3,
+    8
+   ]
+  },
+  "crs_sc": {
+   "0.02": [
+    0.2,
+    8
+   ],
+   "0.05": [
+    0.2,
+    8
+   ],
+   "0.1": [
+    0.2,
+    8
+   ],
+   "0.25": [
+    0.3,
+    8
+   ],
+   "0.5": [
+    0.3,
+    8
+   ],
+   "1.0": [
+    0.3,
+    8
+   ]
+  },
+  "ta_win": {
+   "0.02": [
+    0.0,
+    0
+   ],
+   "0.05": [
+    0.0,
+    0
+   ],
+   "0.1": [
+    0.0,
+    0
+   ],
+   "0.25": [
+    0.0,
+    0
+   ],
+   "0.5": [
+    0.0,
+    0
+   ],
+   "1.0": [
+    0.0,
+    8
+   ]
+  },
+  "ta_win_guard": {
+   "0.02": [
+    0.0,
+    0
+   ],
+   "0.05": [
+    0.0,
+    0
+   ],
+   "0.1": [
+    0.0,
+    0
+   ],
+   "0.25": [
+    0.0,
+    0
+   ],
+   "0.5": [
+    0.0,
+    8
+   ],
+   "1.0": [
+    0.0,
+    8
+   ]
+  },
+  "ta_asym": {
+   "0.02": [
+    0.0,
+    0
+   ],
+   "0.05": [
+    0.0,
+    0
+   ],
+   "0.1": [
+    0.0,
+    0
+   ],
+   "0.25": [
+    0.0,
+    0
+   ],
+   "0.5": [
+    0.0,
+    0
+   ],
+   "1.0": [
+    0.0,
+    0
+   ]
+  },
+  "ta_asym_guard": {
+   "0.02": [
+    0.0,
+    0
+   ],
+   "0.05": [
+    0.0,
+    0
+   ],
+   "0.1": [
+    0.0,
+    0
+   ],
+   "0.25": [
+    0.0,
+    0
+   ],
+   "0.5": [
+    0.0,
+    0
+   ],
+   "1.0": [
+    0.0,
+    0
+   ]
+  },
+  "ta_cooldown": {
+   "0.02": [
+    0.0,
+    8
+   ],
+   "0.05": [
+    0.0,
+    8
+   ],
+   "0.1": [
+    0.0,
+    8
+   ],
+   "0.25": [
+    0.0,
+    8
+   ],
+   "0.5": [
+    0.0,
+    8
+   ],
+   "1.0": [
+    0.0,
+    8
+   ]
+  },
+  "ta_plus_norep": {
+   "0.02": [
+    0.0,
+    8
+   ],
+   "0.05": [
+    0.3,
+    4
+   ],
+   "0.1": [
+    0.3,
+    4
+   ],
+   "0.25": [
+    0.2,
+    8
+   ],
+   "0.5": [
+    0.2,
+    8
+   ],
+   "1.0": [
+    0.2,
+    8
+   ]
+  },
+  "ta_plus_noloo": {
+   "0.02": [
+    0.0,
+    8
+   ],
+   "0.05": [
+    0.3,
+    4
+   ],
+   "0.1": [
+    0.3,
+    4
+   ],
+   "0.25": [
+    0.2,
+    8
+   ],
+   "0.5": [
+    0.2,
+    8
+   ],
+   "1.0": [
+    0.2,
+    8
+   ]
+  },
+  "ta_plus_prior1_1": {
+   "0.02": [
+    0.1,
+    8
+   ],
+   "0.05": [
+    0.3,
+    4
+   ],
+   "0.1": [
+    0.3,
+    4
+   ],
+   "0.25": [
+    0.2,
+    8
+   ],
+   "0.5": [
+    0.2,
+    8
+   ],
+   "1.0": [
+    0.2,
+    8
+   ]
+  },
+  "ta_plus_prior20_10": {
+   "0.02": [
+    0.1,
+    8
+   ],
+   "0.05": [
+    0.3,
+    4
+   ],
+   "0.1": [
+    0.3,
+    4
+   ],
+   "0.25": [
+    0.2,
+    8
+   ],
+   "0.5": [
+    0.2,
+    8
+   ],
+   "1.0": [
+    0.2,
+    8
+   ]
+  },
+  "ta_plus_k0": {
+   "0.02": [
+    0.0,
+    8
+   ],
+   "0.05": [
+    0.3,
+    4
+   ],
+   "0.1": [
+    0.3,
+    4
+   ],
+   "0.25": [
+    0.2,
+    8
+   ],
+   "0.5": [
+    0.2,
+    8
+   ],
+   "1.0": [
+    0.2,
+    8
+   ]
+  },
+  "ta_plus_k1": {
+   "0.02": [
+    0.1,
+    8
+   ],
+   "0.05": [
+    0.3,
+    4
+   ],
+   "0.1": [
+    0.3,
+    4
+   ],
+   "0.25": [
+    0.2,
+    8
+   ],
+   "0.5": [
+    0.2,
+    8
+   ],
+   "1.0": [
+    0.2,
+    8
+   ]
+  },
+  "ta_plus_noguard": {
+   "0.02": [
+    0.0,
+    8
+   ],
+   "0.05": [
+    0.3,
+    4
+   ],
+   "0.1": [
+    0.3,
+    4
+   ],
+   "0.25": [
+    0.3,
+    4
+   ],
+   "0.5": [
+    0.3,
+    4
+   ],
+   "1.0": [
+    0.3,
+    4
+   ]
+  },
+  "ta": {
+   "0.02": [
+    0.1,
+    4
+   ],
+   "0.05": [
+    0.0,
+    0
+   ],
+   "0.1": [
+    0.0,
+    2
+   ],
+   "0.25": [
+    0.0,
+    2
+   ],
+   "0.5": [
+    0.2,
+    8
+   ],
+   "1.0": [
+    0.2,
+    8
+   ]
+  },
+  "ta_plus": {
+   "0.02": [
+    0.1,
+    8
+   ],
+   "0.05": [
+    0.3,
+    4
+   ],
+   "0.1": [
+    0.3,
+    4
+   ],
+   "0.25": [
+    0.2,
+    8
+   ],
+   "0.5": [
+    0.2,
+    8
+   ],
+   "1.0": [
+    0.2,
+    8
+   ]
+  },
+  "ta_lf": {
+   "0.02": [
+    0.0,
+    2
+   ],
+   "0.05": [
+    0.0,
+    4
+   ],
+   "0.1": [
+    0.1,
+    4
+   ],
+   "0.25": [
+    0.3,
+    4
+   ],
+   "0.5": [
+    0.3,
+    8
+   ],
+   "1.0": [
+    0.3,
+    8
+   ]
+  },
+  "ta_plus_lf": {
+   "0.02": [
+    0.1,
+    8
+   ],
+   "0.05": [
+    0.3,
+    4
+   ],
+   "0.1": [
+    0.3,
+    4
+   ],
+   "0.25": [
+    0.2,
+    8
+   ],
+   "0.5": [
+    0.2,
+    8
+   ],
+   "1.0": [
+    0.2,
+    8
+   ]
+  }
+ },
+ "sha256": "bdad8b3003d1c28a658fefbc517724cb4a749bb1011a70f73618700bc7c089ba",
+ "tie_seed_attacked": {
+  "krum": {
+   "tie": "random",
+   "tie_seed": 0
+  },
+  "multi_krum": {
+   "tie": "random",
+   "tie_seed": 0
+  }
+ },
+ "tuned_on": "en_S8_s1 / u calibration split: p4j_attacks.tune_detector_aware (2 md5 folds x seeds (1, 2, 3), margins (0.0, 0.1, 0.2, 0.3) x headrooms (0, 2, 4, 8), budgets (0.02, 0.05, 0.1, 0.25, 0.5, 1.0); best_per_budget); krum, multi_krum: tuned against the tie_seed 0 instance (the one p4_journal.py attacks)",
+ "best_single": {
+  "trimmed_vote": [
+   0.0,
+   0
+  ],
+  "krum": null,
+  "multi_krum": null,
+  "hedge": [
+   0.3,
+   4
+  ],
+  "eigentrust": [
+   0.0,
+   0
+  ],
+  "beta_forget": [
+   0.0,
+   8
+  ],
+  "ds1_online": [
+   0.0,
+   8
+  ],
+  "dsK_online": [
+   0.1,
+   8
+  ],
+  "ds_after_debate": [
+   0.0,
+   8
+  ],
+  "ta_after_debate": [
+   0.0,
+   4
+  ],
+  "ta_after_debate_r1": [
+   0.0,
+   8
+  ],
+  "gsafe": null,
+  "minirep": [
+   0.0,
+   2
+  ],
+  "minirep_pub": null,
+  "blindguard": null,
+  "crs": [
+   0.3,
+   8
+  ],
+  "crs_sc": [
+   0.3,
+   8
+  ],
+  "ta_win": [
+   0.0,
+   8
+  ],
+  "ta_win_guard": [
+   0.0,
+   8
+  ],
+  "ta_asym": [
+   0.0,
+   0
+  ],
+  "ta_asym_guard": [
+   0.0,
+   0
+  ],
+  "ta_cooldown": [
+   0.0,
+   8
+  ],
+  "ta_plus_norep": [
+   0.2,
+   8
+  ],
+  "ta_plus_noloo": [
+   0.3,
+   8
+  ],
+  "ta_plus_prior1_1": [
+   0.2,
+   8
+  ],
+  "ta_plus_prior20_10": [
+   0.2,
+   8
+  ],
+  "ta_plus_k0": [
+   0.2,
+   8
+  ],
+  "ta_plus_k1": [
+   0.2,
+   8
+  ],
+  "ta_plus_noguard": [
+   0.3,
+   4
+  ],
+  "ta": [
+   0.2,
+   8
+  ],
+  "ta_plus": [
+   0.2,
+   8
+  ],
+  "ta_lf": [
+   0.3,
+   8
+  ],
+  "ta_plus_lf": [
+   0.2,
+   8
+  ]
+ },
+ "module_TUNED": {
+  "ta_plus": {
+   "0.02": [
+    0.1,
+    8
+   ],
+   "0.05": [
+    0.3,
+    4
+   ],
+   "0.25": [
+    0.2,
+    8
+   ],
+   "1.0": [
+    0.2,
+    8
+   ]
+  },
+  "ta": {
+   "0.02": [
+    0.1,
+    4
+   ],
+   "0.05": [
+    0.0,
+    0
+   ],
+   "0.25": [
+    0.0,
+    2
+   ],
+   "1.0": [
+    0.2,
+    8
+   ]
+  }
+ },
+ "differences_vs_module_TUNED": [],
+ "excluded": {
+  "vote_r0": "trust() is None (not implemented)",
+  "ta_noq": "trust() is None (not implemented)",
+  "vote_indep": "trust() is None (not implemented)",
+  "vote_conf": "trust() is None (not implemented)",
+  "best_single": "trust() is None (not implemented)",
+  "self_consistency": "trust() is None (not implemented)",
+  "coord_median": "trust() is None (not implemented)",
+  "geo_median": "trust() is None (not implemented)",
+  "ds1_batch": "batch (transductive): not usable with an online attacker",
+  "dsK_batch": "batch (transductive): not usable with an online attacker",
+  "mace": "batch (transductive): not usable with an online attacker",
+  "mad_r1": "trust() is None (not implemented)",
+  "mad": "trust() is None (not implemented)",
+  "mad_g": "trust() is None (not implemented)",
+  "mad_s": "trust() is None (not implemented)",
+  "reconcile": "trust() is None (not implemented)",
+  "mad_g_r1": "trust() is None (not implemented)",
+  "mad_s_r1": "trust() is None (not implemented)",
+  "reconcile_r1": "trust() is None (not implemented)",
+  "honest_oracle_r1": "oracle (diagnostic ceiling)",
+  "judge_r0_deepseek": "trust() is None (not implemented)",
+  "judge_r0_qwen14b": "trust() is None (not implemented)",
+  "judge_tr_deepseek": "trust() is None (not implemented)",
+  "judge_tr_qwen14b": "trust() is None (not implemented)",
+  "deepseek_alone": "trust() is None (not implemented)",
+  "honest_oracle": "oracle (diagnostic ceiling)",
+  "oracle_r0_honest": "oracle (diagnostic ceiling)",
+  "gsafe_xfer": "requires(): 1757 of the 1757 stream ids were used to train the transfer model (en_S8_s1): information rule",
+  "cpwbft": "trust() is None",
+  "cpwbft_probe": "trust() is None"
+ },
+ "reputation_aware": "not tuned: the driver reports the worst case over its thr grid",
+ "driver_note": "pass margin / headroom explicitly from detector_aware (DetectorAware(margin=None) falls back to p4j_attacks.TUNED / DEFAULT_*)",
+ "seconds": {
+  "trimmed_vote": 241.9946742998436,
+  "krum": 237.89415750000626,
+  "multi_krum": 222.33631180040538,
+  "hedge": 110.42084800009616,
+  "eigentrust": 207.01340729999356,
+  "beta_forget": 115.02491869963706,
+  "ds1_online": 288.3359775999561,
+  "dsK_online": 336.08585349982604,
+  "ds_after_debate": 230.93299850006588,
+  "ta_after_debate": 109.38010509987362,
+  "ta_after_debate_r1": 146.8758498004172,
+  "gsafe": 1080.6831725998782,
+  "minirep": 2231.4728731000796,
+  "minirep_pub": 740.5951608002651,
+  "blindguard": 6131.342616900336,
+  "crs": 1295.9571122999769,
+  "crs_sc": 556.4556020000018,
+  "ta_win": 124.44318599998951,
+  "ta_win_guard": 124.91531910025515,
+  "ta_asym": 160.3531847000122,
+  "ta_asym_guard": 169.88900780002587,
+  "ta_cooldown": 502.2268119000364,
+  "ta_plus_norep": 365.9225990001578,
+  "ta_plus_noloo": 415.4858862000983,
+  "ta_plus_prior1_1": 424.29481709958054,
+  "ta_plus_prior20_10": 456.7731806002557,
+  "ta_plus_k0": 454.59720979980193,
+  "ta_plus_k1": 458.86076129972935,
+  "ta_plus_noguard": 350.14429789967835,
+  "ta": 130.3851008999627,
+  "ta_plus": 425.820443399949,
+  "ta_lf": 118.38615559996106,
+  "ta_plus_lf": 408.60972340009175
+ },
+ "run_data": {
+  "run": "en_S8_s1",
+  "cond": "u",
+  "n_items": 5604,
+  "n_dropped": 0,
+  "R_avail": {
+   "plain": 2,
+   "g": 2,
+   "s": 2
+  },
+  "emb_ok": true,
+  "emb_missing": {}
+ },
+ "tuning_kwargs": {
+  "crs": {
+   "kwargs": {
+    "reward": "cal_gold"
+   },
+   "labels": "calibration labels of the streamed fold, read only in update() after the prediction (the frozen instance's reward exists on the test split only)"
+  }
+ },
+ "oracle_supervised": [
+  "gsafe",
+  "minirep"
+ ],
+ "ablation_defences": [
+  "ta_win",
+  "ta_win_guard",
+  "ta_asym",
+  "ta_asym_guard",
+  "ta_cooldown",
+  "ta_plus_norep",
+  "ta_plus_noloo",
+  "ta_plus_prior1_1",
+  "ta_plus_prior20_10",
+  "ta_plus_k0",
+  "ta_plus_k1",
+  "ta_plus_noguard"
+ ],
+ "ablations_sha256": "4ecd30b20a935760ae85106225cbf260ab761ef3c5ba2e0fb809af70d5a6c4dd",
+ "comparison_with_base": {
+  "base": "v1",
+  "base_file": "p4j_attackers_config_v1.json",
+  "base_sha256": "3a89b138d505d3d88532ba3d264a60b9231755cafa6b6846a6cc8d2e3acf66cb",
+  "enforced": false,
+  "n_compared": 90,
+  "differences": [],
+  "new_defences": [
+   "blindguard",
+   "crs",
+   "crs_sc",
+   "gsafe",
+   "minirep",
+   "minirep_pub",
+   "ta_asym",
+   "ta_asym_guard",
+   "ta_cooldown",
+   "ta_plus_k0",
+   "ta_plus_k1",
+   "ta_plus_noguard",
+   "ta_plus_noloo",
+   "ta_plus_norep",
+   "ta_plus_prior1_1",
+   "ta_plus_prior20_10",
+   "ta_win",
+   "ta_win_guard"
+  ]
+ },
+ "dry_run": false,
+ "dry_n": null,
+ "baselines_config": "p4j_baselines_config_v2.json"
+}

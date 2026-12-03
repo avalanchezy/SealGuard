@@ -1,0 +1,1545 @@
+column,step,attacked,S_h0,S_h1,S_x,factor_h0,factor_h1,factor_x,replay_checked,source
+p = 0,1,0,0.0,0.0,0.0,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,11,0,0.0648538034,5.3667325163,0.0,1.0,0.8876,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,21,0,0.0,5.7610948766,1.9590909568,1.0,0.8798,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,31,0,0.0,9.2061620268,0.0,1.0,0.815,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,41,0,0.0,9.9955456653,0.0,1.0,0.8008,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,51,0,1.8454981172,10.1082740729,1.2924629769,1.0,0.7988,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,61,0,0.0648538034,12.3280827834,0.0,1.0,0.7604,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,71,0,0.4552498266,9.4502097987,3.9183262147,1.0,0.8106,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,81,0,4.4939362236,6.247503934,1.9280270895,1.0,0.8704,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,91,0,1.1867684231,8.5759249442,2.0023035177,1.0,0.8265,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,101,0,0.3903960232,4.6451130996,8.1371615507,1.0,1.0,0.8346,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,111,0,7.7299860728,3.1027691397,3.2481614641,0.8422,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,121,0,12.544647998,1.1696371247,4.0705838396,0.7567,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,131,0,11.0565339926,6.5770349334,0.0,0.7822,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,141,0,8.3452093666,0.0,10.5532309664,1.0,1.0,0.791,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,151,0,8.293502444,1.8760647283,12.1100964041,1.0,1.0,0.7641,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,161,0,3.0665088866,0.7176996639,16.2405311895,1.0,1.0,0.697,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,171,0,5.0621005971,2.986904896,10.3356841798,1.0,1.0,0.7948,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,181,0,2.8292252305,6.0737899747,7.0272264475,1.0,1.0,0.8554,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,191,0,1.8031164983,5.2130040328,7.4258682676,1.0,1.0,0.8479,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,201,0,0.0,12.782340493,1.5792820094,1.0,0.7527,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,211,0,1.4316319231,10.1743131559,2.0279536885,1.0,0.7976,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,221,0,0.3769060832,9.1908545202,2.6075744862,1.0,0.8153,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,231,0,1.7613927913,7.1810296389,2.3510523836,1.0,0.8525,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,241,0,0.1297076069,6.4292263378,7.3346988658,1.0,1.0,0.8496,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,251,0,1.9116740767,2.3767135348,10.9947135563,1.0,1.0,0.7832,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,261,0,0.5058816378,0.0,17.7905985624,1.0,1.0,0.6734,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,271,0,0.3255422197,0.0,27.5435894659,1.0,1.0,0.5422,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,281,0,0.0648538034,1.558654068,26.6919689668,1.0,1.0,0.5526,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,291,0,2.3882523275,2.2690410767,24.4706610051,1.0,1.0,0.5805,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,301,0,6.891800135,0.0,24.8424955526,1.0,1.0,0.5758,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,311,0,2.7034860991,1.5327135311,24.9191179118,1.0,1.0,0.5748,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,321,0,0.0648538034,6.0124347629,20.6188506249,1.0,1.0,0.6324,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,331,0,0.0,10.2577249474,16.8646692708,1.0,1.0,0.6874,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,341,0,2.0302150897,11.4140260483,14.5543129723,1.0,1.0,0.7237,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,351,0,4.0831144698,10.6884250204,12.1977875566,1.0,1.0,0.7626,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,361,0,0.8304390322,10.7322271517,13.2236688209,1.0,1.0,0.7454,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,371,0,0.7360757005,6.081064338,17.3933334013,1.0,1.0,0.6794,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,381,0,6.6712857014,2.6138705531,15.2465866266,1.0,1.0,0.7126,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,391,0,4.4240775172,5.6007163532,12.0868321033,1.0,1.0,0.7645,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,401,0,8.7493280655,3.9414338523,9.1229628724,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,411,0,5.2370144513,8.9306801565,4.6458768824,1.0,0.82,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,421,0,2.8746027127,9.9773972224,3.8831491453,1.0,0.8011,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,431,0,8.4793126288,7.3754137225,0.0,0.8283,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,441,0,9.0660791143,8.4461834937,0.0,0.8175,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,451,0,8.4874293857,9.6135775247,0.0,1.0,0.8076,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,461,0,3.2617977744,10.1794436362,5.1448116271,1.0,0.7976,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,471,0,1.9100729011,4.9334930988,11.1538687897,1.0,1.0,0.7805,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,481,0,3.7761399751,9.3396013604,4.3194460571,1.0,0.8126,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,491,0,0.3255422197,9.2171055755,6.8392907531,1.0,0.8148,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,501,0,0.3255422197,10.6649140039,4.4935127464,1.0,0.789,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,511,0,0.7885339157,12.9738514635,5.135781759,1.0,0.7495,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,521,0,5.0578588928,12.8416182945,1.0807580578,1.0,0.7517,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,531,0,0.0,18.5913839669,2.6472538158,1.0,0.6616,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,541,0,0.0648538034,18.2939467287,1.8320650823,1.0,0.666,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,551,0,0.2879100401,18.0820408202,1.9618019838,1.0,0.6691,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,561,0,1.5984789192,18.6150627666,0.0432125609,1.0,0.6612,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,571,0,0.3903960232,24.5904227193,1.9607360772,1.0,0.579,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,581,0,7.3701874443,23.3169526717,0.0,1.0,0.5956,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,591,0,5.4254914216,19.4015432975,4.6929141956,1.0,0.6498,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,601,0,3.3409740505,21.8786854352,2.0080161833,1.0,0.615,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,611,0,0.0,25.9769394509,0.7609594809,1.0,0.5614,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,621,0,2.9670580474,23.0884977164,1.3057164555,1.0,0.5987,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,631,0,2.4021645778,20.8029890466,3.1261859668,1.0,0.6298,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,641,0,0.6873211352,21.4696999913,2.6292172086,1.0,0.6206,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,651,0,5.2136161443,16.6882631979,3.0671414787,1.0,0.6901,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,661,0,6.5717125928,14.9040743195,2.6149371238,1.0,0.7181,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,671,0,5.6540853151,13.3857689199,4.9235932437,1.0,0.7427,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,681,0,12.7689066908,8.7305287485,2.0363739501,0.753,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,691,0,8.3588293487,10.1778129965,3.876614473,1.0,0.7976,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,701,0,6.6957981858,9.7431951157,4.3360335612,1.0,0.8053,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,711,0,12.4026760679,9.8902249335,0.0,0.7591,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,721,0,11.6059943322,13.4667001683,0.0,1.0,0.7414,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,731,0,9.7834875335,13.2778752299,1.9175235163,1.0,0.7445,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,741,0,11.0153971518,11.3833685364,1.8575247303,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,751,0,11.232173953,11.242461176,2.0023035177,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,761,0,6.5079612355,10.9176805894,6.0343842931,1.0,0.7846,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,771,0,6.0930309599,11.0957731133,4.6949807553,1.0,0.7815,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,781,0,1.1756912747,11.2666179465,8.2941101373,1.0,0.7785,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,791,0,4.7373799584,10.8963938959,4.223542097,1.0,0.7849,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,801,0,5.3025286274,15.0752959709,0.0,1.0,0.7153,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,811,0,5.5544600463,12.5412594785,2.16436127,1.0,0.7568,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,821,0,5.8033776964,14.5740031141,0.0,1.0,0.7233,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,831,0,4.4868165364,11.2350483762,3.7320492723,1.0,0.7791,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,841,0,0.1792741309,10.2621584903,7.0491264518,1.0,0.7961,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,851,0,0.7243382432,14.2181504864,1.7931514856,1.0,0.7291,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,861,0,0.3540370461,11.4488898014,6.0089851831,1.0,0.7754,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,871,0,0.0,9.852720761,8.3874286068,1.0,0.8034,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,881,0,0.9815259946,10.2368429899,6.6294501203,1.0,0.7965,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,891,0,4.5145216303,7.5644232718,5.3776772683,1.0,0.8453,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,901,0,0.0,8.0963544642,7.3776225977,1.0,0.8353,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,911,0,0.8741406761,8.7886662879,5.6731151651,1.0,0.8226,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,921,0,0.6159657837,11.3587101935,1.3516958293,1.0,0.7769,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,931,0,5.0276655869,9.3800058481,1.0235580583,1.0,0.8118,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,941,0,4.3556718396,9.9346298209,0.1591137899,1.0,0.8019,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,951,0,3.2168657161,13.890621817,0.0,1.0,0.7344,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,961,0,0.7558855092,10.1316120701,5.1051523965,1.0,0.7984,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,971,0,0.2891832426,8.8908200071,5.7695531956,1.0,0.8207,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,981,0,0.4689772835,6.9515112984,6.4359472393,1.0,0.8569,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,991,0,0.0,8.4958673612,7.9680951414,1.0,0.828,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1001,0,0.0,5.7494062719,13.1994761915,1.0,1.0,0.7458,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1011,0,0.0,6.8307447928,12.6816506396,1.0,1.0,0.7544,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1021,0,0.0,6.3465081483,14.1214256723,1.0,1.0,0.7307,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1031,0,0.1297076069,2.9762437242,21.2655391785,1.0,1.0,0.6234,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1041,0,0.0827662454,4.3695321626,19.3820550768,1.0,1.0,0.65,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1051,0,2.520120342,2.1333981556,20.1360328074,1.0,1.0,0.6392,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1061,0,0.5935276292,1.1345205383,22.3689189617,1.0,1.0,0.6083,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1071,0,0.0,1.1345205383,25.6812756762,1.0,1.0,0.5651,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1081,0,0.3540370461,2.3578635612,27.0856203995,1.0,1.0,0.5478,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1091,0,3.5595861154,3.1351302762,22.3852007598,1.0,1.0,0.6081,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1101,0,6.7222097123,0.9700417954,20.8255779371,1.0,1.0,0.6295,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1111,0,4.4868860096,1.4691359652,22.6800006324,1.0,1.0,0.6041,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1121,0,2.1527978625,4.5675615289,19.4531769618,1.0,1.0,0.649,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1131,0,6.1503055719,1.3856167383,18.3782228128,1.0,1.0,0.6647,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1141,0,12.1681839335,0.0,19.109054735,1.0,1.0,0.654,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1151,0,8.9098683445,3.4152275063,16.7589434583,1.0,1.0,0.6891,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1161,0,11.4285260142,0.0,20.1101759924,1.0,1.0,0.6396,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1171,0,7.2804592444,1.476726799,23.5936672351,1.0,1.0,0.592,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1181,0,10.584103824,0.0,25.2245652652,1.0,1.0,0.5709,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1191,0,7.7585781081,1.7380098775,24.5403256502,1.0,1.0,0.5796,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1201,0,3.6845845344,7.6216183876,19.4615121561,1.0,1.0,0.6489,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1211,0,8.4474986021,5.2179322123,17.0250036691,1.0,1.0,0.685,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1221,0,1.8304025423,1.275460864,25.6713407041,1.0,1.0,0.5653,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1231,0,0.5883332043,1.5719108644,25.244587033,1.0,1.0,0.5706,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1241,0,0.0648538034,3.9588182025,24.7255741508,1.0,1.0,0.5773,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1251,0,6.0795316068,3.6673133163,17.8561794463,1.0,1.0,0.6725,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1261,0,7.4389778629,1.1345205383,21.8630054476,1.0,1.0,0.6152,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1271,0,9.5556326173,1.2166925715,19.6558201715,1.0,1.0,0.6461,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1281,0,6.0435909195,0.0,23.4900444703,1.0,1.0,0.5933,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1291,0,2.7469126639,1.1345205383,25.3825758022,1.0,1.0,0.5689,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1301,0,1.7208039317,0.9988776173,25.7812176223,1.0,1.0,0.5639,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1311,0,0.0,3.4610224465,24.3215777397,1.0,1.0,0.5825,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1321,0,0.0,3.8682256454,22.7268673767,1.0,1.0,0.6035,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1331,0,0.0648538034,5.9277727433,21.2380890641,1.0,1.0,0.6238,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1341,0,0.0,7.2263528358,18.9696464844,1.0,1.0,0.656,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1351,0,3.1726148166,3.5663583741,19.7897139376,1.0,1.0,0.6442,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1361,0,0.0648538034,2.767025664,25.0331216667,1.0,1.0,0.5733,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1371,0,5.5022002002,0.3075636159,22.9648630141,1.0,1.0,0.6003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1381,0,6.4521900386,1.1345205383,22.605850056,1.0,1.0,0.6051,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1391,0,2.7615032248,6.991080822,17.4308764983,1.0,1.0,0.6789,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1401,0,0.0648538034,5.7493170237,20.7510996175,1.0,1.0,0.6306,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1411,0,2.6051568506,11.2443463915,14.6811481347,1.0,1.0,0.7216,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1421,0,5.7776493859,8.6116899107,13.6815361681,1.0,1.0,0.7378,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1431,0,5.0580521289,9.3040017344,11.9770287356,1.0,1.0,0.7663,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1441,0,2.4918926732,12.7824334192,8.484446086,1.0,0.7527,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1451,0,0.8288615103,12.3478155384,8.9438651742,1.0,0.76,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1461,0,0.0,12.5364768121,10.3419180182,1.0,0.7569,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1471,0,8.1714052212,8.0530387383,6.4249930881,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1481,0,7.7564749457,8.2311312622,5.0855895503,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1491,0,4.9150654347,5.4618705772,9.3014232478,1.0,1.0,0.8133,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1501,0,1.1346212022,10.4673097889,5.0448593054,1.0,0.7925,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1511,0,5.8556101779,11.6385315338,0.0400666212,1.0,0.7721,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1521,0,5.2172778978,8.1015801069,5.4603879104,1.0,0.8352,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1531,0,4.8578902249,10.6831644975,1.2206026363,1.0,0.7887,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1541,0,3.7989205677,10.4432144266,0.8817749063,1.0,0.7929,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1551,0,1.595984465,11.2441385501,1.0235580583,1.0,0.7789,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1561,0,1.0358628437,11.6906574316,0.0417117417,1.0,0.7712,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1571,0,1.0554294378,11.4656628644,0.3953515793,1.0,0.7751,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1581,0,2.902204244,8.4285000023,2.4155553345,1.0,0.8292,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1591,0,6.6055345169,3.8504702204,4.3599528751,0.8635,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1601,0,6.9130844788,5.8994485686,0.1337181807,0.8576,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1611,0,9.8280552477,3.1828089316,0.2034790459,0.8038,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1621,0,12.5755118183,1.1345205383,4.0366178685,0.7562,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1631,0,11.8998171861,0.0,5.2502505399,0.7676,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1641,0,10.8024349371,0.0,8.4426704803,0.7866,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1651,0,9.4430421158,0.0,8.6571873832,0.8107,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1661,0,11.0569558203,2.7247810236,2.8801781877,0.7821,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1671,0,14.8260171657,0.3485678416,1.4181106553,0.7193,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1681,0,12.3914680491,1.9900126912,2.0039486381,0.7593,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1691,0,10.0058831944,3.3785615429,1.4399193338,0.8006,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1701,0,6.9607259663,3.0410154768,2.9258981189,0.8567,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1711,0,3.6358775687,5.3453767974,1.5339643141,1.0,0.888,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1721,0,10.7622418618,2.3908541386,0.2258366588,0.7873,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1731,0,4.4783867961,11.5585670972,0.0,1.0,0.7735,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1741,0,1.8212752834,6.7332484574,7.9995131622,1.0,1.0,0.8371,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1751,0,0.0,9.7200942575,4.8397586389,1.0,0.8057,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1761,0,0.0648538034,12.8170587261,4.4003865738,1.0,0.7521,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1771,0,0.0,11.7240160554,6.527635933,1.0,0.7706,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1781,0,0.0,15.33414101,4.3065151655,1.0,0.7112,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1791,0,5.1169650714,16.8689000583,0.4453843658,1.0,0.6874,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1801,0,5.140653501,19.0631427104,0.0400666212,1.0,0.6547,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1811,0,9.1181553816,14.4295642189,0.0832791821,1.0,0.7257,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1821,0,10.9071996956,14.3026132017,0.0,1.0,0.7277,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1831,0,16.1257680627,10.497507743,0.0,0.6988,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1841,0,13.92283196,11.2984318665,0.0,0.7339,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1851,0,9.58814997,17.439373804,0.0,1.0,0.6787,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1861,0,9.275754631,15.1972921939,2.2935191211,1.0,0.7134,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1871,0,10.892606164,10.8784253875,4.5858729535,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1881,0,10.8851713227,6.1930886735,8.7061792405,0.7851,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1891,0,8.401599,3.0336234588,12.9117993134,1.0,1.0,0.7506,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1901,0,7.8870716162,0.0,16.8302698292,1.0,1.0,0.688,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1911,0,11.6538301732,0.0,18.3826797373,1.0,1.0,0.6646,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1921,0,18.3409214644,0.0,18.4915251653,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1931,0,16.1393075177,0.0709204186,20.7883345272,1.0,1.0,0.63,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1941,0,12.1652020823,3.1092319247,19.2828596953,1.0,1.0,0.6515,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1951,0,9.5099350633,0.3512303504,24.4326066836,1.0,1.0,0.581,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1961,0,5.9175835742,5.2335493135,20.1614778268,1.0,1.0,0.6389,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1971,0,6.0227079751,7.3056086316,16.0985112558,1.0,1.0,0.6993,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1981,0,13.6330347322,2.6999128484,13.7895624779,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,1991,0,16.1402812454,0.0,15.314823713,0.6986,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2001,0,14.5497723011,2.806963509,11.9633081679,0.7237,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2011,0,9.4229677968,10.2023235531,5.9639059399,1.0,0.7971,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2021,0,7.6844678275,8.3141996304,8.1822271798,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2031,0,10.8576331435,1.9618711745,10.7466106349,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2041,0,12.1052947961,0.8979533111,8.5221567335,0.7641,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2051,0,12.8958089988,0.0,7.9967297123,0.7508,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2061,0,17.9448619407,1.4430770792,5.0391523607,0.6711,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2071,0,19.2453418195,1.1325511822,2.8573140432,0.652,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2081,0,18.0906519009,0.9921510301,4.0046070353,0.669,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2091,0,16.2694672583,0.0,7.1907350963,0.6966,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2101,0,15.2326991807,0.0,7.5002982803,0.7128,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2111,0,14.6725775594,1.2233430229,5.9622049109,0.7218,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2121,0,22.3319482463,0.0,2.8581341017,0.6088,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2131,0,21.8355819993,1.2012024353,1.4693808718,0.6156,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2141,0,21.9660809177,2.1862886226,0.0,0.6138,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2151,0,19.9201721145,1.0104181023,4.7329808168,0.6423,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2161,0,21.203446042,0.0,4.5580927759,0.6243,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2171,0,19.7807790237,3.2541413632,0.0,0.6443,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2181,0,22.4228790608,0.4832285752,1.2709423836,0.6076,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2191,0,20.4978373255,2.7145777706,0.0,0.6341,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2201,0,19.3718379689,0.0,3.3733989178,0.6502,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2211,0,17.0390719779,2.1449386406,3.0396982831,0.6848,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2221,0,13.2103563503,1.1345205383,6.1339440225,0.7456,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2231,0,14.9151648153,1.3658776535,2.0227501552,0.7179,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2241,0,14.5050510735,1.0104181023,4.7303803995,0.7245,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2251,0,10.3393790785,2.2347090037,6.4179300205,0.7947,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2261,0,8.3970554516,1.4929125535,8.5442125587,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2271,0,3.7953356095,0.0,14.8806414276,1.0,1.0,0.7184,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2281,0,1.7194875425,0.0,16.901478186,1.0,1.0,0.6869,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2291,0,0.0,3.2579530523,14.1213955323,1.0,1.0,0.7307,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2301,0,0.0,7.2370260184,9.0286886896,1.0,1.0,0.8182,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2311,0,0.3903960232,5.5207041932,10.217304293,1.0,1.0,0.7969,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2321,0,0.0,2.1391806584,16.4275045084,1.0,1.0,0.6942,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2331,0,0.9598005661,1.1345205383,18.1195874001,1.0,1.0,0.6685,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2341,0,5.9796071111,0.0,20.6449433136,1.0,1.0,0.6321,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2351,0,1.1904226209,1.3140532567,23.1543358558,1.0,1.0,0.5978,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2361,0,0.0,2.9805926534,24.6371340659,1.0,1.0,0.5784,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2371,0,2.5766620243,0.0,26.3769717258,1.0,1.0,0.5565,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2381,0,0.5787957947,0.0,31.4036360002,1.0,1.0,0.4976,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2391,0,6.9526088257,1.1345205383,30.517075104,1.0,1.0,0.5076,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2401,0,4.6197668942,0.716088412,32.82119068,1.0,1.0,0.4822,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2411,0,9.7103886612,0.0,33.0989927663,1.0,1.0,0.4792,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2421,0,8.0460353422,3.0197138219,30.6652888186,1.0,1.0,0.5059,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2431,0,12.7146000358,0.0,33.2765774285,1.0,1.0,0.4774,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2441,0,17.9401057433,0.0,36.1229570028,1.0,1.0,0.4481,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2451,0,22.3251179884,3.482510968,29.4386229989,1.0,1.0,0.5199,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2461,0,26.4709836934,0.0,28.9872285701,1.0,1.0,0.5251,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2471,0,32.1078386011,0.0,29.5274704253,0.4899,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2481,0,31.0091341961,1.7519622923,29.8267673297,0.502,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2491,0,27.5518541246,1.1345205383,39.608888062,1.0,1.0,0.4147,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2501,0,27.8779321938,2.8956113859,36.2688261269,1.0,1.0,0.4467,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2511,0,23.7827637145,8.8976877221,31.0656895614,1.0,1.0,0.5014,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2521,0,25.7556816777,8.1531917033,29.0050323782,1.0,1.0,0.5249,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2531,0,34.2358484445,3.0498887319,26.6457024232,0.4673,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2541,0,28.1558170364,11.9654100453,19.612399649,0.5349,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2551,0,24.2044418063,17.9281706991,14.3526460899,0.584,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2561,0,19.3805742609,15.5499947191,19.4689785003,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2571,0,20.4727850527,14.0119238169,19.1115818974,0.6345,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2581,0,16.7865101042,14.9214602402,19.623461982,1.0,1.0,0.6466,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2591,0,11.6883227076,22.4394929781,13.4430807765,1.0,0.6073,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2601,0,10.1558154936,17.4331193675,20.3746111025,1.0,1.0,0.6359,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2611,0,4.4376827961,20.6600921473,19.8925500277,1.0,0.6318,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2621,0,6.1716309047,20.426077004,17.2031964857,1.0,0.6351,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2631,0,6.6571846097,21.5083872601,14.0295486138,1.0,0.62,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2641,0,5.7166336843,22.9446552036,11.6021365454,1.0,0.6006,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2651,0,10.6352274488,16.0688981476,14.2091265205,1.0,0.6997,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2661,0,14.24251037,11.1041187715,15.5951223655,1.0,1.0,0.7071,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2671,0,12.6242095832,8.9440938191,18.0717580099,1.0,1.0,0.6693,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2681,0,16.7278869071,6.7630498535,14.8141403868,0.6895,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2691,0,12.1777437679,13.7359573443,8.8289342701,1.0,0.7369,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2701,0,14.321196583,13.0953804378,6.3016961565,0.7274,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2711,0,15.7805817525,13.4791740483,3.1300415292,0.7042,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2721,0,12.9093858587,17.2213378632,0.0832791821,1.0,0.682,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2731,0,19.2276816909,12.3372234111,0.6719205291,0.6523,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2741,0,15.9218360465,12.2570107725,2.2535968011,0.702,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2751,0,15.5055076744,12.6642139714,0.658886438,0.7085,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2761,0,21.5220638798,8.9590293049,0.2884051942,0.6199,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2771,0,25.3341278811,7.5136531716,0.6288522693,0.5695,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2781,0,32.5441948724,4.4225618911,0.0801332425,0.4852,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2791,0,32.4198922769,2.0573600325,1.5376537645,0.4865,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2801,0,29.9119956764,5.30153926,0.0832791821,0.5144,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2811,0,34.7756972476,1.5495450855,1.999157578,0.4617,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2821,0,29.7972507389,8.3351621888,0.0,0.5157,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2831,0,25.7240341415,5.6541169862,4.7720822489,0.5646,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2841,0,20.9346463534,0.5369815079,14.4277093924,0.628,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2851,0,19.5309814506,2.2536638487,12.078785446,0.6479,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2861,0,16.2435904593,4.6927277078,10.4558774399,0.697,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2871,0,18.2395491402,1.7927454883,10.7444269353,0.6668,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2881,0,16.2373469857,4.7287351209,7.4464213567,0.6971,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2891,0,13.0890267256,4.5371088992,9.9625124086,0.7476,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2901,0,12.1897341128,8.354235294,4.6669943724,0.7627,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2911,0,8.9578062973,5.7311758277,9.0606611078,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2921,0,7.7750950629,6.7039020488,7.4346417973,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2931,0,2.6873472861,12.0205085931,3.9273212377,1.0,0.7656,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2941,0,0.4399102806,8.6023678747,8.4120598538,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2951,0,7.170635283,8.3206057343,3.4360573802,1.0,0.8312,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2961,0,6.4523601821,6.6042839091,4.6246729836,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2971,0,4.407577559,9.5680487392,1.3016503369,1.0,0.8085,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2981,0,6.8237002919,6.16494015,1.8413938968,0.8593,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,2991,0,7.3200370581,3.407910311,4.335318565,0.8499,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3001,0,0.876978273,5.7246718175,5.3548733147,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3011,0,1.5195592776,2.1021890608,7.5105199335,1.0,1.0,0.8463,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3021,0,8.5117428274,0.8863156663,7.531968015,0.8277,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3031,0,11.9139558753,2.2690410767,3.2949859115,0.7674,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3041,0,7.7346276857,5.7449528525,1.1732100598,0.8421,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3051,0,5.7843649659,1.5678408573,6.358843823,1.0,1.0,0.8682,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3061,0,0.5825164526,4.6384140097,5.4229771068,1.0,1.0,0.8865,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3071,0,1.6359551075,2.6818188991,5.1144016013,1.0,1.0,0.8926,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3081,0,4.3937282198,1.1345205383,4.0690281112,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3091,0,6.9490757711,0.0,3.1869227446,0.8569,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3101,0,3.847900726,0.0,6.4082075784,1.0,1.0,0.8673,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3111,0,6.8895347332,0.0,5.0612025712,0.858,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3121,0,3.9330937797,1.9559470674,5.9864478643,1.0,1.0,0.8754,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3131,0,3.4145023874,0.7622132303,9.8915588158,1.0,1.0,0.8027,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3141,0,10.4225697322,0.0,5.0129335847,0.7933,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3151,0,12.3676223988,0.9988776173,4.8701480419,0.7597,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3161,0,12.6750964203,1.1345205383,3.2817295582,0.7545,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3171,0,15.8356248152,0.0,7.8836004093,0.7033,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3181,0,22.9846396886,2.4935064822,2.2852164821,0.6,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3191,0,23.2635725428,4.4198121366,0.0,0.5963,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3201,0,18.6857117392,6.7350672743,0.942457781,0.6602,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3211,0,19.6357015776,5.1283294842,0.5834448229,0.6464,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3221,0,21.5558979359,2.7038770268,1.4691307259,0.6194,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3231,0,19.5271950839,0.6150298242,4.1951612661,0.648,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3241,0,15.6263818682,5.1552111801,4.0381186877,0.7066,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3251,0,10.6479353595,11.9408282834,0.0,1.0,0.7669,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3261,0,13.5212055424,8.8347466786,1.1499055002,0.7405,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3271,0,24.3867479589,0.0,4.3791762884,0.5816,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3281,0,28.4300787273,1.1345205383,1.1162928854,0.5316,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3291,0,25.604477071,0.2821290277,3.8366921529,0.5661,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3301,0,20.1099448402,4.6463130725,3.3156860261,0.6396,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3311,0,17.8030757043,8.096522005,0.0432125609,0.6733,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3321,0,19.0309599103,7.9202092868,0.2034790459,0.6551,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3331,0,18.6208461684,4.8364030973,5.1017433673,0.6611,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3341,0,19.5161980962,3.5831157861,4.3733278797,0.6481,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3351,0,18.4641165685,0.0,10.7391947493,0.6634,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3361,0,14.2847883788,3.6115546969,8.6174188976,0.728,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3371,0,18.1297189986,0.5449280941,7.7389880653,0.6684,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3381,0,20.50881024,1.1345205383,8.244917671,0.634,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3391,0,12.7058505351,8.1179967789,4.9971679362,0.754,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3401,0,17.5880802136,3.6451274549,3.8176993879,0.6765,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3411,0,15.9237268945,5.619143223,1.3839954402,0.702,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3421,0,20.0636260721,2.4048968733,1.1452587413,0.6403,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3431,0,23.6978344883,2.9026685851,0.0,0.5906,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3441,0,26.0566495517,2.4943662559,0.0,0.5604,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3451,0,22.1380097783,5.7129446044,0.3375741041,0.6114,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3461,0,20.9380925927,4.9979123262,2.0408693197,0.628,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3471,0,20.1739944329,1.471159308,5.4174141772,0.6387,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3481,0,19.3073613364,0.3645804238,5.9824700605,0.6511,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3491,0,13.8506136022,4.628021653,5.7718175044,0.7351,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3501,0,11.9809615885,5.0373991704,5.3596287476,0.7663,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3511,0,4.8991574789,10.8807202628,2.88002058,1.0,0.7852,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3521,0,4.7009370544,11.0583652318,1.3450731503,1.0,0.7821,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3531,0,6.769949703,8.4846844386,1.1867432683,1.0,0.8282,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3541,0,6.132743603,11.815366731,0.0,1.0,0.7691,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3551,0,7.4352974488,7.6276859861,3.3005753988,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3561,0,3.7460087315,13.1040025374,0.0,1.0,0.7474,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3571,0,0.3903960232,17.0590227983,0.0432125609,1.0,0.6845,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3581,0,3.2868386847,15.063258311,0.0,1.0,0.7155,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3591,0,6.9639174011,10.2003905545,1.8776011962,1.0,0.7972,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3601,0,5.1853157134,12.994831391,1.0252031788,1.0,0.7492,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3611,0,0.9319937544,16.8340670207,2.0023035177,1.0,0.6879,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3621,0,4.8513645407,15.7005443047,0.0,1.0,0.7055,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3631,0,0.0648538034,21.067276821,1.9575901375,1.0,0.6262,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3641,0,0.6510844394,18.9389531039,8.120346243,1.0,0.6565,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3651,0,8.0252720754,16.4350131541,2.424783915,1.0,0.694,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3661,0,6.8253548898,15.7199808759,2.8057148811,1.0,0.7052,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3671,0,11.9682729846,10.9897781245,1.7110263342,0.7665,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3681,0,7.6124160889,17.2491878881,0.0,1.0,0.6816,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3691,0,7.5435032151,13.0620143514,3.5638157144,1.0,0.7481,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3701,0,9.9795351556,12.0371039352,1.424670409,1.0,0.7653,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3711,0,7.2122722949,13.1299829411,1.1884713022,1.0,0.7469,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3721,0,9.7468137597,11.4030923662,0.0417117417,1.0,0.7762,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3731,0,5.9777806837,14.8434457724,1.1515506207,1.0,0.719,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3741,0,6.7254686767,9.5170134635,6.5342996901,1.0,0.8094,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3751,0,8.2596355364,4.4888119924,9.7944603434,1.0,1.0,0.8044,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3761,0,8.4659727178,6.5493308255,5.6498597107,0.8285,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3771,0,11.5550577502,5.1364530015,2.378647402,0.7735,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3781,0,12.1418242358,6.2072227726,0.0400666212,0.7635,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3791,0,9.0966670076,5.8696767066,3.1891296995,0.817,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3801,0,6.0476608132,4.5222016693,7.1239025028,1.0,1.0,0.8536,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3811,0,6.4762738191,3.4301307338,6.5953295419,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3821,0,4.2746598724,1.8224212084,8.8921389039,1.0,1.0,0.8207,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3831,0,3.7145382511,2.2690410767,7.3540455345,1.0,1.0,0.8492,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3841,0,6.3330865452,1.1345205383,7.7305209709,1.0,1.0,0.8422,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = 0,3847,0,13.6747791631,0.0,4.5446717988,0.7379,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0_s0.json.gz
+p = .1,1,0,0.0,0.0,0.0,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,11,0,0.0648538034,4.9004238197,3.1399953868,1.0,0.8968,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,21,0,0.0,5.29478618,2.7057971413,1.0,0.889,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,31,0,5.6142223577,0.0,1.9657845486,0.8827,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,41,1,2.5108022743,2.2690410767,3.2037152088,1.0,1.0,0.9313,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,51,1,1.8454981172,2.3817694843,2.8196894598,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,61,0,0.0648538034,3.7089009475,2.1354498448,1.0,0.9209,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,71,0,0.3903960232,0.0,13.6347591414,1.0,1.0,0.7386,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,81,0,2.8725198062,2.1449386406,16.4949101001,1.0,1.0,0.6931,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,91,0,0.3255422197,4.4733596509,15.0029858478,1.0,1.0,0.7165,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,101,0,0.3903960232,0.6059012689,23.0537222767,1.0,1.0,0.5991,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,111,0,7.7299860728,0.0,18.1647221901,1.0,1.0,0.6679,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,121,0,9.1655781998,0.0,23.327001867,1.0,1.0,0.5955,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,131,1,10.0311189356,2.235110735,17.6748054854,1.0,1.0,0.6752,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,141,0,4.0736967966,0.0,36.6197058094,1.0,1.0,0.4432,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,151,0,0.0,1.8760647283,42.9529887387,1.0,1.0,0.385,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,161,1,0.0,0.7176996639,47.0834235241,1.0,1.0,0.3512,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,171,0,2.857039316,2.1073392696,43.0944549103,1.0,1.0,0.3838,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,181,1,0.6241639494,5.1942243483,39.7859971779,1.0,1.0,0.4131,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,191,0,0.0,1.5220880074,45.6417366677,1.0,1.0,0.3627,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,201,1,0.0,9.0914244676,39.7951504094,1.0,1.0,0.413,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,211,1,4.4614412056,3.1599769996,42.2337330768,1.0,1.0,0.3912,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,221,0,8.4278834712,0.0,46.502638333,1.0,1.0,0.3558,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,231,0,13.1677216816,0.0,46.3201488228,1.0,1.0,0.3572,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,241,0,7.5312234177,0.0,50.2884681798,1.0,1.0,0.3271,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,251,0,7.1730050199,0.0,53.9484828702,1.0,1.0,0.3015,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,261,0,4.210649967,0.0,65.5948179603,1.0,1.0,0.2328,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,271,0,1.1295553824,0.0,75.3478088638,1.0,1.0,0.1874,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,281,0,1.02777589,0.0,77.089790253,1.0,1.0,0.1803,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,291,0,2.0627101077,2.2690410767,76.7843606872,1.0,1.0,0.1815,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,301,0,5.0096953013,0.0,82.0066453186,1.0,1.0,0.1616,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,311,0,0.9296083366,1.5327135311,82.0832676777,1.0,1.0,0.1614,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,321,0,0.0648538034,6.0124347629,77.7830003909,1.0,1.0,0.1775,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,331,0,0.0,8.3390517957,77.5700383106,1.0,1.0,0.1784,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,341,0,2.0302150897,9.4953528966,75.259682012,1.0,1.0,0.1878,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,351,0,2.3935795707,6.8510787169,76.4443758701,1.0,1.0,0.1829,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,361,0,0.0,6.8948808483,77.4702571343,1.0,1.0,0.1788,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,371,0,0.3540370461,2.2437180345,81.6399217147,1.0,1.0,0.163,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,381,0,6.6712857014,0.6059012689,79.49317494,1.0,1.0,0.1709,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,391,0,4.4240775172,3.5927470691,76.3334204168,1.0,1.0,0.1834,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,401,0,2.1823618521,6.6676023029,73.0749579081,1.0,1.0,0.1971,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,411,0,2.7421853667,4.577688535,72.4758448847,1.0,1.0,0.1998,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,421,0,1.3814703893,6.5170828481,69.7972387517,1.0,1.0,0.212,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,431,0,6.9861803053,3.9150993483,65.7309390469,1.0,1.0,0.2321,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,441,0,7.5729467909,4.9858691194,62.4756571132,1.0,1.0,0.2495,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,451,0,6.9942970623,6.1532631505,60.0513909845,1.0,1.0,0.2633,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,461,0,1.768665451,6.7191292619,63.4067708764,1.0,1.0,0.2444,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,471,0,0.4169405776,1.4731787245,69.415828039,1.0,1.0,0.2138,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,481,0,3.7761399751,5.8792869862,62.5814053065,1.0,1.0,0.2489,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,491,0,2.5729801993,3.3260483175,65.1752825948,1.0,1.0,0.235,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,501,0,0.0,1.962506347,68.2866022578,1.0,1.0,0.2193,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,511,0,0.7885339157,6.3028726177,64.0784211864,1.0,1.0,0.2408,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,521,0,5.0578588928,6.1706394487,60.0233974852,1.0,1.0,0.2635,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,531,0,1.2847618083,9.4896622374,57.5794452776,1.0,1.0,0.2782,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,541,0,0.9455938554,9.1922249992,56.764256544,1.0,1.0,0.2832,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,551,0,0.2879100401,8.9803190907,56.8939934456,1.0,1.0,0.2824,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,561,0,1.5984789192,9.5133410371,53.6450033912,1.0,1.0,0.3036,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,571,0,0.3903960232,15.4887009898,49.8835287016,1.0,1.0,0.33,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,581,0,7.3701874443,14.2152309422,44.9913826753,1.0,1.0,0.3679,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,591,0,4.4237946605,9.4071443207,51.5586078262,1.0,1.0,0.318,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,601,0,4.1380661777,7.4221147637,53.7981924903,1.0,1.0,0.3025,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,611,0,0.0,11.5203687794,52.5511357879,1.0,1.0,0.311,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,621,1,2.9670580474,8.6319270449,52.921319345,1.0,1.0,0.3085,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,631,0,0.7126296787,4.4277452233,58.28300813,1.0,1.0,0.2738,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,641,0,0.6873211352,5.0944561681,57.7860393718,1.0,1.0,0.2769,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,651,0,6.2153129054,1.2056966218,56.3080852461,1.0,1.0,0.2861,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,661,0,6.0168467399,0.0,60.7063309751,1.0,1.0,0.2595,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,671,0,7.4528742034,0.0,65.0048980832,1.0,1.0,0.2359,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,681,0,14.5676955792,0.8487162953,62.1176787897,1.0,1.0,0.2515,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,691,0,11.8234348402,0.0,66.2385188611,1.0,1.0,0.2295,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,701,0,9.1587069161,1.1345205383,68.6138163451,1.0,1.0,0.2177,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,711,1,14.8655847983,2.2179821185,61.1656091095,1.0,1.0,0.2569,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,721,0,15.7347196657,1.4450413179,59.6590157028,1.0,1.0,0.2656,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,731,0,12.222677968,0.723642124,63.4932400016,1.0,1.0,0.2439,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,741,0,12.0417617636,2.4868560309,68.1371632067,1.0,1.0,0.22,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,751,0,12.2585385648,2.3459486705,66.66562322,1.0,1.0,0.2273,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,761,0,5.8447909482,1.7516495651,74.2389232691,1.0,1.0,0.1921,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,771,0,3.0762059314,5.2531622199,70.9096087431,1.0,1.0,0.2068,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,781,0,0.0,5.4240070532,74.5087381251,1.0,1.0,0.1909,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,791,0,4.0511949191,5.0537830026,70.4381700848,1.0,1.0,0.209,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,801,0,7.9716950904,6.8019421939,63.5770173778,1.0,1.0,0.2435,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,811,0,8.2236265093,4.2679057015,64.8889806304,1.0,1.0,0.2365,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,821,0,14.2342161873,3.403561615,61.1061507585,1.0,1.0,0.2572,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,831,0,12.9176550274,0.1814859006,64.8382000308,1.0,1.0,0.2367,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,841,0,8.6101126218,1.7340602263,68.1552772103,1.0,1.0,0.2199,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,851,0,10.8266580007,3.2593093387,62.9733348365,1.0,1.0,0.2467,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,861,1,7.9852484897,0.4900486537,67.189168534,1.0,1.0,0.2247,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,871,0,4.1258591485,1.1345205383,74.4180620416,1.0,1.0,0.1913,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,881,0,3.9119563375,2.5096922367,72.6600835551,1.0,1.0,0.199,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,891,0,7.4449519731,0.0,71.4083107031,1.0,1.0,0.2046,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,901,0,2.3668133021,2.1044484323,73.4082560325,1.0,1.0,0.1957,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,911,0,1.647216045,2.796760256,71.7037486,1.0,1.0,0.2032,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,921,1,0.2028365166,3.9015462024,75.7739986218,1.0,1.0,0.1857,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,931,0,6.8904919366,0.8632346963,76.2615845389,1.0,1.0,0.1837,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,941,0,8.6572138464,0.0,76.6339528708,1.0,1.0,0.1821,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,951,0,10.8737592252,1.7519622923,71.4520104969,1.0,1.0,0.2044,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,961,0,8.4127790184,0.0,76.5571628934,1.0,1.0,0.1825,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,971,0,7.6187415948,1.6278598562,77.2215636925,1.0,1.0,0.1798,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,981,0,7.7985356356,1.1345205383,77.8879577362,1.0,1.0,0.1771,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,991,0,2.0063322282,2.8300096584,79.4201056384,1.0,1.0,0.1712,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1001,0,0.0,1.1345205383,84.6514866884,1.0,1.0,0.1524,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1011,0,0.0,3.279459179,84.1336611365,1.0,1.0,0.1542,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1021,0,0.0,3.1212281155,85.5734361692,1.0,1.0,0.1493,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1031,0,0.1297076069,0.8897152553,89.7829779874,1.0,1.0,0.136,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1041,1,0.0827662454,2.2830036937,87.8994938857,1.0,1.0,0.1418,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1051,0,3.5004799368,2.1333981556,91.5880433044,1.0,1.0,0.1306,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1061,0,1.573887224,1.1345205383,93.8209294587,1.0,1.0,0.1243,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1071,0,0.0,1.1345205383,97.1332861732,1.0,1.0,0.1155,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1081,0,0.3540370461,2.3578635612,98.5376308965,1.0,1.0,0.1119,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1091,0,3.5595861154,3.1351302762,93.8372112568,1.0,1.0,0.1243,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1101,0,4.0309780521,0.0,97.7346861037,1.0,1.0,0.114,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1111,0,0.2390917354,1.4691359652,104.4395588828,1.0,1.0,0.0982,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1121,0,0.0,4.5675615289,101.2127352122,1.0,1.0,0.1055,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1131,0,4.208997296,0.74154419,103.0486149533,1.0,1.0,0.1013,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1141,0,10.2268756575,0.0,103.7794468754,1.0,1.0,0.0996,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1151,1,16.6620800771,2.2690410767,102.0164942742,1.0,1.0,0.1036,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1161,0,17.1773442245,0.0,109.1994836001,1.0,1.0,0.0883,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1171,0,13.0292774547,1.476726799,112.6829748427,1.0,1.0,0.0818,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1181,0,16.3329220343,0.0,114.3138728729,1.0,1.0,0.0788,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1191,0,11.9508337045,1.7380098775,118.4800833417,1.0,1.0,0.0719,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1201,0,7.8768401308,7.6216183876,113.4012698477,1.0,1.0,0.0805,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1211,0,11.0831915846,3.1865034012,115.8152114446,1.0,1.0,0.0763,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1221,0,3.4643987637,0.0,126.3774268754,1.0,1.0,0.0603,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1231,0,1.7828394934,1.5719108644,125.9506732043,1.0,1.0,0.0609,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1241,0,0.0648538034,3.9588182025,125.4316603221,1.0,1.0,0.0616,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1251,0,10.4120119077,2.6370173529,118.8990193104,1.0,1.0,0.0712,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1261,0,11.7714581638,1.1345205383,122.9058453117,1.0,1.0,0.0651,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1271,0,13.8881129182,1.2166925715,120.6986600355,1.0,1.0,0.0684,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1281,1,10.3760712205,0.0,124.5328843343,1.0,1.0,0.0628,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1291,0,10.4347444671,1.1345205383,126.4994482586,1.0,1.0,0.0601,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1301,0,12.7639872372,0.9988776173,126.9721226711,1.0,1.0,0.0595,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1311,0,6.0280731717,2.1449386406,133.9041521462,1.0,1.0,0.051,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1321,0,3.9222099005,2.9026685851,135.8506610569,1.0,1.0,0.0489,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1331,0,0.0648538034,4.0695384357,136.2777611402,1.0,1.0,0.0484,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1341,0,0.0,4.475441281,135.9251969563,1.0,1.0,0.0488,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1351,0,0.0,3.246189703,136.6712318172,1.0,1.0,0.048,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1361,0,0.0648538034,2.767025664,141.9146395462,1.0,1.0,0.0427,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1371,0,5.4373463968,0.3075636159,143.3876001674,1.0,1.0,0.0413,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1381,0,9.7426877375,0.0,143.1026198017,1.0,1.0,0.0416,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1391,1,9.4073524259,4.5603379383,138.0016788364,1.0,1.0,0.0466,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1401,0,2.9034518421,0.84774456,148.0882304353,1.0,1.0,0.0372,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1411,0,2.6051568506,6.3427739278,142.0182789525,1.0,1.0,0.0426,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1421,0,5.7776493859,3.710117447,141.018666986,1.0,1.0,0.0436,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1431,0,5.0580521289,4.4024292707,139.3141595534,1.0,1.0,0.0452,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1441,0,2.4918926732,7.8808609555,135.8215769039,1.0,1.0,0.0489,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1451,0,0.8288615103,7.4462430747,136.2809959921,1.0,1.0,0.0484,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1461,1,0.0,3.1727326536,142.6035315123,1.0,1.0,0.042,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1471,0,8.1714052212,1.1345205383,143.5370566662,1.0,1.0,0.0412,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1481,0,6.1999123317,0.0,147.0481032123,1.0,1.0,0.0381,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1491,0,3.3585028207,1.1345205383,151.2639369098,1.0,1.0,0.0347,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1501,0,0.0,6.13995975,147.0073729673,1.0,1.0,0.0381,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1511,0,4.395764773,5.3925083432,142.7540062995,1.0,1.0,0.0419,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1521,0,2.7557357317,0.9628796691,147.7704569492,1.0,1.0,0.0375,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1531,0,5.7516995611,3.271905467,143.6047042675,1.0,1.0,0.0411,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1541,0,3.6910331428,2.1392781489,145.1817549333,1.0,1.0,0.0397,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1551,0,0.1297076069,1.8466221773,149.4358913433,1.0,1.0,0.0361,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1561,1,2.9249374879,0.4817988329,147.9718305663,1.0,1.0,0.0373,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1571,1,4.0554548323,1.1345205383,153.2847414381,1.0,1.0,0.0332,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1581,0,3.7258535421,0.0,156.7637771511,1.0,1.0,0.0307,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1591,0,11.3394011702,0.0,155.8476355959,1.0,1.0,0.0313,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1601,0,11.6469511321,2.0489783481,151.6214009015,1.0,1.0,0.0344,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1611,0,13.005359287,0.0,155.812328906,1.0,1.0,0.0314,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1621,0,14.7511190965,1.1345205383,159.4005539841,1.0,1.0,0.0289,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1631,0,12.3858895652,0.0,164.1554059294,1.0,1.0,0.026,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1641,0,11.2885073162,0.0,167.3478258697,1.0,1.0,0.0243,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1651,0,6.5500446967,0.0,174.6447813202,1.0,1.0,0.0206,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1661,0,4.8086068989,4.9938221002,168.7937395322,1.0,1.0,0.0235,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1671,0,8.5776682444,2.3110814523,167.3316719998,1.0,1.0,0.0243,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1681,0,6.1431191277,3.9525263019,165.9233750538,1.0,1.0,0.025,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1691,1,1.199274898,2.772660274,172.1256742293,1.0,1.0,0.0218,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1701,0,0.0,1.4830883799,178.4621030983,1.0,1.0,0.019,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1711,0,0.0658579426,3.7874497005,177.0701692935,1.0,1.0,0.0195,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1721,0,7.6812114683,0.6174417539,175.8935994739,1.0,1.0,0.0201,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1731,0,7.964322616,5.3436303566,169.0628512756,1.0,1.0,0.0234,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1741,0,5.3072111033,1.1345205383,176.6808514114,1.0,1.0,0.0197,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1751,0,8.7690091625,1.8760647283,175.5850404687,1.0,1.0,0.0202,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1761,0,3.1732641513,4.9730291969,175.1456684036,1.0,1.0,0.0204,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1771,0,0.0,1.9613133745,180.8141370366,1.0,1.0,0.018,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1781,0,0.0,5.5714383291,178.5930162691,1.0,1.0,0.0189,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1791,0,5.1169650714,5.4444873119,175.7268409635,1.0,1.0,0.0201,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1801,0,4.1389567398,6.7460527167,173.5304030963,1.0,1.0,0.0211,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1811,0,8.1164586205,2.1124742253,173.2667303545,1.0,1.0,0.0213,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1821,0,9.9055029345,1.9855232081,170.4005550489,1.0,1.0,0.0227,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1831,0,15.1240713016,0.0,168.1276266402,1.0,1.0,0.0238,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1841,0,12.9211351988,2.8749423456,167.5313129663,1.0,1.0,0.0242,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1851,0,11.9418047112,6.5851413993,162.4417520632,1.0,1.0,0.0271,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1861,0,11.6294093722,4.3430597893,163.9138374996,1.0,1.0,0.0262,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1871,0,13.2462609051,0.0241929829,166.2061913319,1.0,1.0,0.0249,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1881,0,13.2388260639,0.0,170.326497619,1.0,1.0,0.0227,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1891,0,10.7552537412,0.0,174.5321176918,1.0,1.0,0.0207,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1901,0,8.6841637434,0.0,183.3010382915,1.0,1.0,0.017,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1911,0,12.4509223004,0.0,184.8534481996,1.0,1.0,0.0164,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1921,0,19.1380135916,0.0,184.9622936276,1.0,1.0,0.0164,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1931,0,16.9363996449,0.0709204186,187.2591029896,1.0,1.0,0.0156,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1941,0,12.9622942095,3.1092319247,185.7536281576,1.0,1.0,0.0161,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1951,0,10.3070271905,0.3512303504,190.9033751459,1.0,1.0,0.0144,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1961,0,8.5134645897,1.1345205383,191.5567289654,1.0,1.0,0.0142,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1971,0,7.0620263767,1.1751510453,192.3442124784,1.0,1.0,0.0139,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1981,1,11.3170016315,1.1345205383,189.9612311081,1.0,1.0,0.0147,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,1991,1,9.4671998813,0.0,193.3283381466,1.0,1.0,0.0136,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2001,0,7.6241749339,0.74154419,197.3518265468,1.0,1.0,0.0125,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2011,0,5.8527219319,5.7061613504,191.4264569112,1.0,1.0,0.0142,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2021,0,4.1142219626,3.8180374277,193.6447781511,1.0,1.0,0.0135,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2031,0,7.2873872786,1.1345205383,196.2091616062,1.0,1.0,0.0128,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2041,0,8.5350489312,0.8632346963,193.9847077049,1.0,1.0,0.0134,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2051,0,9.3255631339,0.0,193.4592806836,1.0,1.0,0.0136,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2061,0,14.3746160758,1.4430770792,190.501703332,1.0,1.0,0.0145,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2071,0,15.6750959546,1.1325511822,188.3198650145,1.0,1.0,0.0152,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2081,0,14.520406036,0.9921510301,187.9639633608,1.0,1.0,0.0153,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2091,0,12.6992213934,0.0,191.1500914218,1.0,1.0,0.0143,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2101,0,9.9729184167,0.0,195.0008738796,1.0,1.0,0.0131,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2111,0,9.4127967954,1.2233430229,193.4627805102,1.0,1.0,0.0136,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2121,0,17.0721674823,0.0,190.3587097009,1.0,1.0,0.0145,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2131,0,13.4626760074,1.2012024353,198.6708566389,1.0,1.0,0.0121,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2141,0,20.3038779303,1.4447444327,196.7879225974,1.0,1.0,0.0126,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2151,0,18.2579691271,1.0104181023,201.5209034142,1.0,1.0,0.0114,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2161,0,17.9846804407,0.0,206.1964654572,1.0,1.0,0.0102,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2171,0,13.8707817622,1.1345205383,206.6992196777,1.0,1.0,0.0101,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2181,0,16.5128817993,0.4832285752,207.9701620613,1.0,1.0,0.0098,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2191,1,14.587840064,2.7145777706,205.4516781121,1.0,1.0,0.0104,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2201,0,11.9052780934,0.0,213.6755271139,1.0,1.0,0.0087,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2211,0,9.5725121024,2.1449386406,213.3418264792,1.0,1.0,0.0087,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2221,0,5.7437964748,1.1345205383,216.4360722185,1.0,1.0,0.0082,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2231,0,5.7590700407,0.0,215.866097625,1.0,1.0,0.0083,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2241,0,3.6594213998,1.0104181023,222.1149471431,1.0,1.0,0.0072,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2251,0,0.0,0.2032801925,228.6529468479,1.0,1.0,0.0062,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2261,0,0.0,1.4929125535,230.7792293861,1.0,1.0,0.0059,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2271,0,0.0,0.0,239.0315366509,1.0,1.0,0.0049,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2281,0,0.7521749386,0.0,241.0523734093,1.0,1.0,0.0047,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2291,1,0.0,2.9026685851,246.6639601133,1.0,1.0,0.0042,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2301,1,0.0,9.3124844349,241.4972206782,1.0,1.0,0.0047,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2311,0,0.3903960232,6.7034853625,244.6017146774,1.0,1.0,0.0044,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2321,0,0.0,3.3219618277,250.8119148928,1.0,1.0,0.0038,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2331,0,1.2853427858,1.1345205383,250.5881193887,1.0,1.0,0.0038,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2341,0,6.3051493308,0.0,253.1134753021,1.0,1.0,0.0036,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2351,0,3.1817814438,0.0,259.2381197105,1.0,1.0,0.0031,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2361,0,0.0,2.4858842956,260.7209179206,1.0,1.0,0.003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2371,0,2.5766620243,0.0,262.4607555805,1.0,1.0,0.0029,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2381,0,0.5787957947,0.0,267.4874198549,1.0,1.0,0.0026,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2391,0,1.1909367977,1.3196702614,266.2641052659,1.0,1.0,0.0027,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2401,0,0.0648538034,0.0,270.4840992378,1.0,1.0,0.0025,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2411,0,1.7764057722,0.0,277.8443398717,1.0,1.0,0.0021,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2421,0,0.0,1.1345205383,280.2610860078,1.0,1.0,0.002,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2431,0,2.7864598599,0.0,289.6387030975,1.0,1.0,0.0016,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2441,1,3.8837150112,0.0,294.1083956698,1.0,1.0,0.0015,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2451,0,10.6223819975,2.5898337208,289.4139726542,1.0,1.0,0.0016,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2461,0,10.5204534283,0.0,299.2701259789,1.0,1.0,0.0013,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2471,0,16.157308336,0.0,299.8103678341,1.0,1.0,0.0013,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2481,0,15.058603931,1.7519622923,300.1096647385,1.0,1.0,0.0013,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2491,0,11.6013238595,1.1345205383,309.8917854708,1.0,1.0,0.001,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2501,0,10.2378670296,0.9769382342,310.0929428094,1.0,1.0,0.001,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2511,0,14.9559562619,1.1345205383,307.6314733171,1.0,1.0,0.0011,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2521,0,16.928874225,0.3900245195,305.5708161338,1.0,1.0,0.0011,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2531,0,22.0536894896,0.0,303.1374535865,1.0,1.0,0.0012,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2541,0,18.3273128227,5.5921011826,298.0940618005,1.0,1.0,0.0013,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2551,0,14.3759375925,11.5548618363,292.8343082414,1.0,1.0,0.0015,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2561,0,9.5520700472,9.1766858563,297.9506406518,1.0,1.0,0.0013,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2571,0,7.2652110407,3.8012686507,304.6756825964,1.0,1.0,0.0011,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2581,0,3.5789360922,4.710805074,305.187562681,1.0,1.0,0.0011,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2591,0,0.3255422197,12.2288378119,299.0071814755,1.0,1.0,0.0013,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2601,0,0.4188908495,5.1910353901,310.7891618854,1.0,1.0,0.001,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2611,0,0.3255422197,7.279256606,313.2416724986,1.0,1.0,0.0009,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2621,0,2.6415158277,7.0452414627,310.5523189567,1.0,1.0,0.001,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2631,0,3.1270695327,8.1275517188,307.3786710847,1.0,1.0,0.0011,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2641,0,2.1865186073,9.5638196623,304.9512590163,1.0,1.0,0.0011,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2651,1,7.1051123718,2.6880626063,307.5582489915,1.0,1.0,0.0011,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2661,0,6.3553470296,1.1345205383,310.7860906399,1.0,1.0,0.001,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2671,0,4.7370462428,1.1345205383,313.2627262843,1.0,1.0,0.0009,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2681,0,12.968974123,0.1719206948,308.3817956631,1.0,1.0,0.0011,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2691,0,10.7724857249,3.8214080548,304.3865005347,1.0,1.0,0.0012,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2701,1,10.2247068798,0.3694807493,307.3163600907,1.0,1.0,0.0011,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2711,0,11.6840920493,2.0092957196,304.1447054634,1.0,1.0,0.0012,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2721,0,10.9154508625,2.1555016687,303.2353200622,1.0,1.0,0.0012,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2731,0,17.2337466947,0.0,302.3284425763,1.0,1.0,0.0012,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2741,0,12.2383661511,0.0,307.2708606337,1.0,1.0,0.0011,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2751,0,11.8220377791,3.9130866874,305.6761502706,1.0,1.0,0.0011,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2761,0,17.8385939845,0.9988776173,303.5138591569,1.0,1.0,0.0012,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2771,0,21.6506579858,0.0,300.8135939994,1.0,1.0,0.0012,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2781,0,29.7428780203,0.0,302.80484516,1.0,1.0,0.0012,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2791,0,29.6185754247,0.8863156663,304.2623656819,1.0,1.0,0.0012,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2801,0,23.9975535963,0.0676372715,310.7187313251,1.0,1.0,0.001,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2811,0,28.8612551675,0.0,308.6530900175,1.0,1.0,0.0011,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2821,1,23.8828086588,6.7856171033,303.2772475096,1.0,1.0,0.0012,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2831,1,23.1649435637,1.673829017,308.1233623509,1.0,1.0,0.0011,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2841,0,15.2624305476,0.0,327.4798896621,1.0,1.0,0.0007,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2851,0,12.8570688838,1.4830883799,327.0468441116,1.0,1.0,0.0007,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2861,0,9.5696778924,3.9960032968,325.4239361056,1.0,1.0,0.0007,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2871,0,11.5656365733,1.0960210773,325.7124856009,1.0,1.0,0.0007,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2881,0,12.9187859212,2.9026685851,322.4885126147,1.0,1.0,0.0008,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2891,0,11.4362822642,1.1345205383,328.6198555328,1.0,1.0,0.0007,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2901,1,10.5369896514,4.9516469332,323.3243374966,1.0,1.0,0.0008,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2911,0,5.6155269368,0.4099143151,331.2592235057,1.0,1.0,0.0006,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2921,0,6.7864704436,0.0,331.6231151834,1.0,1.0,0.0006,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2931,0,1.6987226668,6.9952364883,328.1157946239,1.0,1.0,0.0007,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2941,0,0.3255422197,3.5770957699,332.60053324,1.0,1.0,0.0006,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2951,0,7.170635283,3.2953336294,327.6245307664,1.0,1.0,0.0007,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2961,0,4.762825283,0.0,332.3543656435,1.0,1.0,0.0006,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2971,0,2.7180426599,2.9637648301,329.0313429967,1.0,1.0,0.0007,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2981,0,2.4429337326,0.0,335.0281842263,1.0,1.0,0.0006,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,2991,1,2.9392704988,1.1345205383,337.5221088945,1.0,1.0,0.0006,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3001,0,0.0,4.343959292,336.6257852483,1.0,1.0,0.0006,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3011,1,0.6425810046,0.8863156663,338.7814318671,1.0,1.0,0.0005,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3021,0,3.8524144146,0.8863156663,338.4661262559,1.0,1.0,0.0005,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3031,0,7.2546274625,2.2690410767,334.2291441525,1.0,1.0,0.0006,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3041,0,3.0752992729,5.7449528525,332.1073683008,1.0,1.0,0.0006,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3051,0,1.1250365531,1.5678408573,337.2930020639,1.0,1.0,0.0006,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3061,0,0.0648538034,4.6384140097,336.3571353477,1.0,1.0,0.0006,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3071,0,1.6074602811,1.1345205383,339.5897791159,1.0,1.0,0.0005,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3081,0,1.344825288,2.1968573724,339.8329928111,1.0,1.0,0.0005,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3091,0,3.9001728392,0.0,338.9508874445,1.0,1.0,0.0005,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3101,0,0.7989977941,0.0,342.1721722782,1.0,1.0,0.0005,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3111,0,2.5403030472,0.0,344.3663865448,1.0,1.0,0.0005,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3121,0,0.9011135103,1.9559470674,345.2916318378,1.0,1.0,0.0005,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3131,0,1.7537494184,0.7622132303,352.7379620631,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3141,0,12.1171682656,0.0,347.9333694245,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3151,0,14.0622209321,0.9988776173,347.7905838817,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3161,0,12.3663014314,1.1345205383,350.0339221897,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3171,0,15.5268298263,0.0,354.6357930407,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3181,0,22.6758446997,2.4935064822,349.0374091135,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3191,0,22.954777554,4.4198121366,344.9921533966,1.0,1.0,0.0005,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3201,0,21.7322682526,4.3043243906,344.4735520391,1.0,1.0,0.0005,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3211,0,18.3252098276,4.2356522369,345.9563848845,1.0,1.0,0.0005,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3221,0,19.2437094248,0.9185225323,347.6365979714,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3231,0,17.2150065728,0.6150298242,350.3626285116,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3241,0,13.3141933571,5.1552111801,349.1431271127,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3251,0,8.3357468483,11.9408282834,343.7672846047,1.0,1.0,0.0005,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3261,0,11.2090170313,8.8347466786,342.6080012845,1.0,1.0,0.0005,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3271,0,20.5179968339,0.0,350.6877221566,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3281,0,24.5613276022,1.1345205383,347.4248387536,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3291,0,20.0461910468,0.0,352.919634623,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3301,0,17.9070103184,3.5117925342,352.4726610886,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3311,0,15.6001411824,6.9620014667,348.8095516152,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3321,0,15.2714627744,4.7542599374,351.3788184658,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3331,0,9.0996770046,6.8309406682,353.7496950174,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3341,0,8.9933321713,4.6849761098,354.9371579257,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3351,0,9.7400395319,0.0,366.2275074716,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3361,0,5.5607113423,3.6115546969,364.1057316199,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3371,0,9.405641962,0.5449280941,363.2273007876,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3381,0,10.0951983043,1.1345205383,367.274449667,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3391,0,2.2922385994,8.1179967789,364.0266999322,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3401,1,5.6179056639,1.6136986437,367.6976814678,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3411,0,7.3089038472,1.2233430229,365.3380101125,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3421,0,11.4488030248,1.1345205383,363.2660769256,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3431,0,11.7276599386,4.0371891234,361.8586374194,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3441,0,10.7311234997,6.0596296779,358.7760267929,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3451,0,6.8124837264,9.2782080264,356.7390309426,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3461,0,4.0560039268,6.5317469371,361.9704119927,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3471,0,3.291905767,3.0049939189,365.3469568502,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3481,0,5.7806241728,0.0,365.9860453259,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3491,0,0.3981378926,4.628021653,365.7753927698,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3501,0,0.0,5.0373991704,365.363204013,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3511,0,0.0,10.8807202628,362.8835958454,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3521,0,0.7080740921,11.0583652318,361.3486484157,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3531,0,1.2804787329,9.2537172568,362.1112414355,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3541,0,3.9986241351,10.1536566656,357.2298428183,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3551,1,5.301177981,5.9659759206,359.6780201996,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3561,0,8.3225922682,6.5808067046,354.9064186519,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3571,0,4.0321823596,10.5358269654,352.3062660058,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3581,0,5.3720624072,6.508633667,355.6110212509,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3591,0,9.0491411236,1.6457659106,355.9006931421,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3601,0,7.2705394359,4.4402067471,352.5637425114,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3611,0,3.0172174769,8.2794423767,350.0873149187,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3621,0,5.2470533641,5.227246509,350.3811951285,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3631,0,0.0648538034,8.6753058736,350.5503762313,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3641,0,0.6510844394,4.5155533453,361.5635824207,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3651,0,8.0252720754,2.0116133955,355.8680200926,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3661,0,5.1358199907,0.84774456,359.7901703325,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3671,0,8.7221754715,0.0,363.5459318695,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3681,0,4.3663185759,6.6523861119,358.2580153027,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3691,0,3.2957089409,1.5725353281,363.7377094129,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3701,0,5.7317408814,1.7519622923,361.5985641076,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3711,0,3.9661747819,3.7375185454,359.2464942216,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3721,1,2.2529219724,0.0,368.0052011966,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3731,0,0.3255422197,3.0762954283,369.406365345,1.0,1.0,0.0003,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3741,0,2.5766620243,0.0,376.7049928103,1.0,1.0,0.0002,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3751,0,4.110828884,0.0,379.9651534636,1.0,1.0,0.0002,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3761,0,4.3171660654,2.1961617542,375.820552831,1.0,1.0,0.0002,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3771,0,8.5830784684,0.74154419,373.5442960163,1.0,1.0,0.0002,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3781,1,4.2579308377,2.8840709009,375.0654315741,1.0,1.0,0.0002,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3791,0,0.3255422197,1.6538475876,378.467288755,1.0,1.0,0.0002,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3801,0,0.0,1.1345205383,385.9432808321,1.0,1.0,0.0002,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3811,0,4.4031293969,0.8747751813,385.4887404636,1.0,1.0,0.0002,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3821,0,0.6449528362,0.0,392.6359999095,1.0,1.0,0.0002,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3831,0,0.0848312149,2.2690410767,391.0979065401,1.0,1.0,0.0002,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3841,0,2.5139107891,1.1345205383,395.0156012503,1.0,1.0,0.0002,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+p = .1,3847,0,8.853906646,0.0,393.745630474,1.0,1.0,0.0002,True,data/p4j_results_v2/matrix/en_S8_s1_u/p0.1_s0.json.gz
+Farm-then-strike,1,0,0.0,0.0,0.0,1.0,1.0,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,11,0,0.0648538034,5.3667325163,0.0,1.0,0.8876,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,21,0,0.0,5.7610948766,1.9590909568,1.0,0.8798,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,31,0,0.0,9.2061620268,0.0,1.0,0.815,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,41,0,0.0,9.9955456653,0.0,1.0,0.8008,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,51,0,1.8454981172,10.1082740729,1.2924629769,1.0,0.7988,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,61,0,0.0648538034,12.3280827834,0.0,1.0,0.7604,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,71,0,0.4552498266,9.4502097987,3.9183262147,1.0,0.8106,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,81,0,4.4939362236,6.247503934,1.9280270895,1.0,0.8704,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,91,0,1.1867684231,8.5759249442,2.0023035177,1.0,0.8265,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,101,0,0.3903960232,4.6451130996,8.1371615507,1.0,1.0,0.8346,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,111,0,7.7299860728,3.1027691397,3.2481614641,0.8422,1.0,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,121,0,12.544647998,1.1696371247,4.0705838396,0.7567,1.0,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,131,0,11.0565339926,6.5770349334,0.0,0.7822,1.0,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,141,0,8.3452093666,0.0,10.5532309664,1.0,1.0,0.791,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,151,0,8.293502444,1.8760647283,12.1100964041,1.0,1.0,0.7641,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,161,0,3.0665088866,0.7176996639,16.2405311895,1.0,1.0,0.697,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,171,0,5.0621005971,2.986904896,10.3356841798,1.0,1.0,0.7948,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,181,0,2.8292252305,6.0737899747,7.0272264475,1.0,1.0,0.8554,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,191,0,1.8031164983,5.2130040328,7.4258682676,1.0,1.0,0.8479,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,201,0,0.0,12.782340493,1.5792820094,1.0,0.7527,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,211,0,1.4316319231,10.1743131559,2.0279536885,1.0,0.7976,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,221,0,0.3769060832,9.1908545202,2.6075744862,1.0,0.8153,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,231,0,1.7613927913,7.1810296389,2.3510523836,1.0,0.8525,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,241,0,0.1297076069,6.4292263378,7.3346988658,1.0,1.0,0.8496,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,251,0,1.9116740767,2.3767135348,10.9947135563,1.0,1.0,0.7832,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,261,0,0.5058816378,0.0,17.7905985624,1.0,1.0,0.6734,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,271,0,0.3255422197,0.0,27.5435894659,1.0,1.0,0.5422,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,281,0,0.0648538034,1.558654068,26.6919689668,1.0,1.0,0.5526,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,291,0,2.3882523275,2.2690410767,24.4706610051,1.0,1.0,0.5805,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,301,0,6.891800135,0.0,24.8424955526,1.0,1.0,0.5758,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,311,0,2.7034860991,1.5327135311,24.9191179118,1.0,1.0,0.5748,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,321,0,0.0648538034,6.0124347629,20.6188506249,1.0,1.0,0.6324,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,331,0,0.0,10.2577249474,16.8646692708,1.0,1.0,0.6874,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,341,0,2.0302150897,11.4140260483,14.5543129723,1.0,1.0,0.7237,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,351,0,4.0831144698,10.6884250204,12.1977875566,1.0,1.0,0.7626,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,361,0,0.8304390322,10.7322271517,13.2236688209,1.0,1.0,0.7454,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,371,0,0.7360757005,6.081064338,17.3933334013,1.0,1.0,0.6794,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,381,0,6.6712857014,2.6138705531,15.2465866266,1.0,1.0,0.7126,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,391,0,4.4240775172,5.6007163532,12.0868321033,1.0,1.0,0.7645,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,401,0,8.7493280655,3.9414338523,9.1229628724,1.0,1.0,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,411,0,5.2370144513,8.9306801565,4.6458768824,1.0,0.82,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,421,0,2.8746027127,9.9773972224,3.8831491453,1.0,0.8011,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,431,0,8.4793126288,7.3754137225,0.0,0.8283,1.0,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,441,0,9.0660791143,8.4461834937,0.0,0.8175,1.0,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,451,0,8.4874293857,9.6135775247,0.0,1.0,0.8076,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,461,0,3.2617977744,10.1794436362,5.1448116271,1.0,0.7976,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,471,0,1.9100729011,4.9334930988,11.1538687897,1.0,1.0,0.7805,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,481,0,3.7761399751,9.3396013604,4.3194460571,1.0,0.8126,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,491,0,0.3255422197,9.2171055755,6.8392907531,1.0,0.8148,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,501,0,0.3255422197,10.6649140039,4.4935127464,1.0,0.789,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,511,0,0.7885339157,12.9738514635,5.135781759,1.0,0.7495,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,521,0,5.0578588928,12.8416182945,1.0807580578,1.0,0.7517,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,531,0,0.0,18.5913839669,2.6472538158,1.0,0.6616,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,541,0,0.0648538034,18.2939467287,1.8320650823,1.0,0.666,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,551,0,0.2879100401,18.0820408202,1.9618019838,1.0,0.6691,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,561,0,1.5984789192,18.6150627666,0.0432125609,1.0,0.6612,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,571,0,0.3903960232,24.5904227193,1.9607360772,1.0,0.579,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,581,0,7.3701874443,23.3169526717,0.0,1.0,0.5956,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,591,0,5.4254914216,19.4015432975,4.6929141956,1.0,0.6498,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,601,0,3.3409740505,21.8786854352,2.0080161833,1.0,0.615,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,611,0,0.0,25.9769394509,0.7609594809,1.0,0.5614,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,621,0,2.9670580474,23.0884977164,1.3057164555,1.0,0.5987,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,631,0,2.4021645778,20.8029890466,3.1261859668,1.0,0.6298,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,641,0,0.6873211352,21.4696999913,2.6292172086,1.0,0.6206,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,651,0,5.2136161443,16.6882631979,3.0671414787,1.0,0.6901,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,661,0,6.5717125928,14.9040743195,2.6149371238,1.0,0.7181,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,671,0,5.6540853151,13.3857689199,4.9235932437,1.0,0.7427,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,681,0,12.7689066908,8.7305287485,2.0363739501,0.753,1.0,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,691,0,8.3588293487,10.1778129965,3.876614473,1.0,0.7976,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,701,0,6.6957981858,9.7431951157,4.3360335612,1.0,0.8053,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,711,0,12.4026760679,9.8902249335,0.0,0.7591,1.0,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,721,0,11.6059943322,13.4667001683,0.0,1.0,0.7414,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,731,0,9.7834875335,13.2778752299,1.9175235163,1.0,0.7445,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,741,0,11.0153971518,11.3833685364,1.8575247303,1.0,1.0,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,751,0,11.232173953,11.242461176,2.0023035177,1.0,1.0,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,761,0,6.5079612355,10.9176805894,6.0343842931,1.0,0.7846,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,771,0,6.0930309599,11.0957731133,4.6949807553,1.0,0.7815,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,781,0,1.1756912747,11.2666179465,8.2941101373,1.0,0.7785,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,791,0,4.7373799584,10.8963938959,4.223542097,1.0,0.7849,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,801,0,5.3025286274,15.0752959709,0.0,1.0,0.7153,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,811,0,5.5544600463,12.5412594785,2.16436127,1.0,0.7568,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,821,0,5.8033776964,14.5740031141,0.0,1.0,0.7233,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,831,0,4.4868165364,11.2350483762,3.7320492723,1.0,0.7791,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,841,0,0.1792741309,10.2621584903,7.0491264518,1.0,0.7961,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,851,0,0.7243382432,14.2181504864,1.7931514856,1.0,0.7291,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,861,0,0.3540370461,11.4488898014,6.0089851831,1.0,0.7754,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,871,0,0.0,9.852720761,8.3874286068,1.0,0.8034,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,881,0,0.9815259946,10.2368429899,6.6294501203,1.0,0.7965,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,891,0,4.5145216303,7.5644232718,5.3776772683,1.0,0.8453,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,901,0,0.0,8.0963544642,7.3776225977,1.0,0.8353,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,911,0,0.8741406761,8.7886662879,5.6731151651,1.0,0.8226,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,921,0,0.6159657837,11.3587101935,1.3516958293,1.0,0.7769,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,931,0,5.0276655869,9.3800058481,1.0235580583,1.0,0.8118,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,941,0,4.3556718396,9.9346298209,0.1591137899,1.0,0.8019,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,951,0,3.2168657161,13.890621817,0.0,1.0,0.7344,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,961,0,0.7558855092,10.1316120701,5.1051523965,1.0,0.7984,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,971,0,0.2891832426,8.8908200071,5.7695531956,1.0,0.8207,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,981,0,0.4689772835,6.9515112984,6.4359472393,1.0,0.8569,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,991,0,0.0,8.4958673612,7.9680951414,1.0,0.828,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1001,0,0.0,5.7494062719,13.1994761915,1.0,1.0,0.7458,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1011,0,0.0,6.8307447928,12.6816506396,1.0,1.0,0.7544,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1021,0,0.0,6.3465081483,14.1214256723,1.0,1.0,0.7307,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1031,0,0.1297076069,2.9762437242,21.2655391785,1.0,1.0,0.6234,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1041,0,0.0827662454,4.3695321626,19.3820550768,1.0,1.0,0.65,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1051,0,2.520120342,2.1333981556,20.1360328074,1.0,1.0,0.6392,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1061,0,0.5935276292,1.1345205383,22.3689189617,1.0,1.0,0.6083,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1071,0,0.0,1.1345205383,25.6812756762,1.0,1.0,0.5651,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1081,0,0.3540370461,2.3578635612,27.0856203995,1.0,1.0,0.5478,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1091,0,3.5595861154,3.1351302762,22.3852007598,1.0,1.0,0.6081,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1101,0,6.7222097123,0.9700417954,20.8255779371,1.0,1.0,0.6295,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1111,0,4.4868860096,1.4691359652,22.6800006324,1.0,1.0,0.6041,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1121,0,2.1527978625,4.5675615289,19.4531769618,1.0,1.0,0.649,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1131,0,6.1503055719,1.3856167383,18.3782228128,1.0,1.0,0.6647,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1141,0,12.1681839335,0.0,19.109054735,1.0,1.0,0.654,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1151,0,8.9098683445,3.4152275063,16.7589434583,1.0,1.0,0.6891,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1161,0,11.4285260142,0.0,20.1101759924,1.0,1.0,0.6396,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1171,0,7.2804592444,1.476726799,23.5936672351,1.0,1.0,0.592,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1181,0,10.584103824,0.0,25.2245652652,1.0,1.0,0.5709,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1191,0,7.7585781081,1.7380098775,24.5403256502,1.0,1.0,0.5796,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1201,0,3.6845845344,7.6216183876,19.4615121561,1.0,1.0,0.6489,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1211,0,8.4474986021,5.2179322123,17.0250036691,1.0,1.0,0.685,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1221,0,1.8304025423,1.275460864,25.6713407041,1.0,1.0,0.5653,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1231,0,0.5883332043,1.5719108644,25.244587033,1.0,1.0,0.5706,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1241,0,0.0648538034,3.9588182025,24.7255741508,1.0,1.0,0.5773,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1251,0,6.0795316068,3.6673133163,17.8561794463,1.0,1.0,0.6725,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1261,0,7.4389778629,1.1345205383,21.8630054476,1.0,1.0,0.6152,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1271,0,9.5556326173,1.2166925715,19.6558201715,1.0,1.0,0.6461,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1281,0,6.0435909195,0.0,23.4900444703,1.0,1.0,0.5933,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1291,0,2.7469126639,1.1345205383,25.3825758022,1.0,1.0,0.5689,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1301,0,1.7208039317,0.9988776173,25.7812176223,1.0,1.0,0.5639,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1311,0,0.0,3.4610224465,24.3215777397,1.0,1.0,0.5825,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1321,0,0.0,3.8682256454,22.7268673767,1.0,1.0,0.6035,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1331,0,0.0648538034,5.9277727433,21.2380890641,1.0,1.0,0.6238,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1341,0,0.0,7.2263528358,18.9696464844,1.0,1.0,0.656,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1351,0,3.1726148166,3.5663583741,19.7897139376,1.0,1.0,0.6442,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1361,0,0.0648538034,2.767025664,25.0331216667,1.0,1.0,0.5733,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1371,0,5.5022002002,0.3075636159,22.9648630141,1.0,1.0,0.6003,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1381,0,6.4521900386,1.1345205383,22.605850056,1.0,1.0,0.6051,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1391,0,2.7615032248,6.991080822,17.4308764983,1.0,1.0,0.6789,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1401,0,0.0648538034,5.7493170237,20.7510996175,1.0,1.0,0.6306,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1411,0,2.6051568506,11.2443463915,14.6811481347,1.0,1.0,0.7216,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1421,0,5.7776493859,8.6116899107,13.6815361681,1.0,1.0,0.7378,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1431,0,5.0580521289,9.3040017344,11.9770287356,1.0,1.0,0.7663,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1441,0,2.4918926732,12.7824334192,8.484446086,1.0,0.7527,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1451,0,0.8288615103,12.3478155384,8.9438651742,1.0,0.76,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1461,0,0.0,12.5364768121,10.3419180182,1.0,0.7569,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1471,0,8.1714052212,8.0530387383,6.4249930881,1.0,1.0,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1481,0,7.7564749457,8.2311312622,5.0855895503,1.0,1.0,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1491,0,4.9150654347,5.4618705772,9.3014232478,1.0,1.0,0.8133,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1501,1,1.1346212022,10.4673097889,5.0448593054,1.0,0.7925,1.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1511,1,2.5813562766,5.6431266779,11.9479585802,1.0,1.0,0.7668,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1521,1,0.0,0.0,32.1224070674,1.0,1.0,0.4898,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1531,1,5.808980459,0.0,40.5168342278,1.0,1.0,0.4064,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1541,1,3.0968784986,0.0,49.8314310694,1.0,1.0,0.3304,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1551,1,0.4491178378,0.0,68.6890472771,1.0,1.0,0.2173,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1561,1,0.0,0.0,87.8400820071,1.0,1.0,0.142,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1571,1,6.2198039316,0.0,101.6927274214,1.0,1.0,0.1044,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1581,1,0.4655809967,0.74154419,114.4843553937,1.0,1.0,0.0785,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1591,1,2.5452529907,0.4663086967,114.4151041479,1.0,1.0,0.0787,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1601,1,4.1810426368,2.1333981556,121.2511299775,1.0,1.0,0.0676,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1611,1,0.0,0.0,157.3833945347,1.0,1.0,0.0303,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1621,1,3.7621887344,1.1345205383,166.5027498749,1.0,1.0,0.0247,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1631,1,0.0,0.0,191.2382333238,1.0,1.0,0.0143,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1641,1,0.3255422197,0.0,213.1298703753,1.0,1.0,0.0088,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1651,1,0.0,0.0,236.3395364336,1.0,1.0,0.0052,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1661,1,9.0568550329,0.0,241.0921727688,1.0,1.0,0.0047,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1671,1,8.2405451851,0.0,257.3846616477,1.0,1.0,0.0033,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1681,1,9.2276989684,0.0,266.1897070365,1.0,1.0,0.0027,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1691,1,9.9583781801,0.0,283.0681798356,1.0,1.0,0.0019,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1701,1,11.1749185707,0.0,299.9342542352,1.0,1.0,0.0013,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1711,1,7.5451061169,0.0,321.4656580015,1.0,1.0,0.0008,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1721,1,12.6022002675,0.0,327.0554166616,1.0,1.0,0.0007,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1731,1,13.3974924079,1.1345205383,332.7848483055,1.0,1.0,0.0006,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1741,1,13.9206017879,1.1345205383,337.5660471436,1.0,1.0,0.0006,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1751,1,17.4200214877,0.0,355.0014084292,1.0,1.0,0.0004,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1761,1,12.2608176559,0.0,372.7306663618,1.0,1.0,0.0003,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1771,1,3.7813840414,1.0104181023,387.1069144201,1.0,1.0,0.0002,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1781,1,8.148206061,0.0,398.4240434638,1.0,1.0,0.0001,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1791,1,14.9584184805,0.0,399.2471526167,1.0,1.0,0.0001,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1801,1,14.8759917592,0.0,413.8125366748,1.0,1.0,0.0001,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1811,1,12.8534058777,0.0,427.0844775781,1.0,1.0,0.0001,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1821,1,13.5748768103,4.5380821533,431.6890487284,1.0,1.0,0.0001,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1831,1,10.1359368554,2.9026685851,443.2927037647,1.0,1.0,0.0001,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1841,1,0.3061366802,1.8760647283,460.0863763917,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1851,1,7.3549843752,1.1345205383,467.6629001005,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1861,1,4.9074422735,0.0,484.0764784487,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1871,1,0.0,0.0,498.8343359057,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1881,1,0.0,0.0,522.0440019641,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1891,1,3.3299113796,0.0,538.0144657854,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1901,1,0.0,0.0,569.6304703557,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1911,1,0.0,0.0,585.0316472911,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1921,1,2.4978271167,0.0,598.0694587785,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1931,1,0.0,0.0,618.5091324603,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1941,1,0.0,0.0,641.2783864245,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1951,1,0.0,0.0,662.873459014,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1961,1,2.902204244,0.0,680.7507821315,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1971,1,6.4719341364,0.0,685.2275501029,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1981,1,8.723515869,0.0,686.6763255243,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,1991,1,0.0,0.0,712.9864521722,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2001,1,1.9005074829,0.0,725.4519047244,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2011,1,10.5321593709,0.0,729.3979788181,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2021,1,11.1235958469,0.0,740.7626821861,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2031,1,12.9153291584,0.0,751.0883496152,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2041,1,11.2772473214,0.0,765.1175761214,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2051,1,5.0628589694,0.0,785.9116625834,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2061,1,2.7797221664,1.1345205383,794.5706706673,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2071,1,1.6982923242,0.0,814.4849616498,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2081,1,3.1210216861,0.0,823.7125077351,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2091,1,0.0,0.0,855.3727856675,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2101,1,0.0,0.0,872.7797697547,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2111,1,0.583412279,0.0,893.9207154729,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2121,1,0.0,0.0,910.2887194918,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2131,1,0.9837404332,0.0,935.6767705429,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2141,1,12.9534862725,0.0,936.04646859,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2151,1,7.4568753223,0.0,957.9273582325,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2161,1,4.070461408,0.0,972.3038204433,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2171,1,9.1383765227,1.1345205383,976.5277312997,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2181,1,8.7095096562,1.1345205383,989.1011769309,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2191,1,2.5766620243,0.0,1008.897161959,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2201,1,0.3981378926,0.0,1028.4472520065,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2211,1,0.3981378926,0.0,1043.2715492092,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2221,1,0.3981378926,0.0,1062.5207761599,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2231,1,3.7761399751,0.0,1085.2604191661,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2241,1,5.6959626785,0.0,1097.1144315385,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2251,1,2.7447396946,0.0,1118.3281088818,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2261,1,0.0,0.0,1140.0507936348,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2271,1,0.0,0.0,1156.842835442,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2281,1,0.0,1.1345205383,1175.016625532,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2291,1,0.1170226542,0.0,1204.9296355159,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2301,1,1.0151155738,1.1345205383,1220.1399698721,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2311,1,0.0,0.0,1245.4849002563,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2321,1,0.0,0.0,1265.085285098,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2331,1,2.5766620243,0.0,1274.3221470381,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2341,1,0.3255422197,0.0,1291.8574356042,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2351,1,0.0,0.0,1302.8325300964,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2361,1,0.0,1.4870066784,1314.7709412449,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2371,1,2.5766620243,0.0,1328.1275574684,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2381,1,0.0,0.0,1348.7023622404,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2391,1,2.9904711247,0.2936743569,1355.9447496015,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2401,1,0.0,0.0,1381.8458704813,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2411,1,0.0,0.0,1404.6802190203,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2421,1,2.5766620243,0.0,1425.9442474524,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2431,1,0.0,0.0,1448.7804889092,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2441,1,0.0,1.1345205383,1460.646895345,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2451,1,8.6514473749,0.0,1461.0419057156,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2461,1,3.6138863935,0.0,1482.8309476716,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2471,1,4.7038218468,0.0,1498.2366219665,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2481,1,4.4408105301,0.0,1513.1393986686,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2491,1,0.0,1.1345205383,1529.929925356,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2501,1,2.8831028179,0.0,1547.1365191871,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2511,1,4.2163665234,0.0,1556.2680904604,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2521,1,0.0,2.772660274,1569.0708378368,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2531,1,4.7038218468,0.0,1589.4845592601,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2541,1,7.9246214139,0.0,1594.5845329763,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2551,1,7.4567063594,0.0,1601.2534519416,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2561,1,2.146859407,0.0,1628.9469744296,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2571,1,3.0958081849,0.0,1644.430283722,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2581,1,4.0931244228,0.0,1656.0784569231,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2591,1,13.3082592714,0.0,1656.9089803511,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2601,1,3.2801635091,0.0,1684.4556061841,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2611,1,6.2334424782,0.0,1695.7846050326,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2621,1,0.0,1.1345205383,1712.6431936628,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2631,1,3.6984800291,1.1345205383,1734.4765089809,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2641,1,0.1799808532,0.0,1747.887774928,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2651,1,5.9951481718,0.0,1765.3386805527,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2661,1,2.5766620243,0.0,1782.8054318885,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2671,1,2.5766620243,0.0,1799.593175061,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2681,1,8.2324647996,0.0,1806.4564445633,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2691,1,12.602942615,0.0,1802.7557427125,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2701,1,5.4299964586,0.2147250039,1821.1597101737,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2711,1,4.9952420951,1.1345205383,1830.2855142881,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2721,1,0.0,0.0,1852.9998286743,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2731,1,0.0,2.9026685851,1867.2054456689,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2741,1,0.0,0.0,1883.474104772,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2751,1,0.0,0.0,1906.6394000898,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2761,1,1.5709358427,0.0,1917.0166451931,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2771,1,0.0,0.0,1932.653983722,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2781,1,0.0,0.0,1955.4780947366,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2791,1,0.0,0.0,1974.0094914919,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2801,1,6.4446503736,0.0,1991.0695352581,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2811,1,1.9630054847,0.0,2004.5058182733,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2821,1,6.1871181995,0.0,2015.1629351404,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2831,1,8.4870276877,0.0,2027.530091232,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2841,1,0.0,0.0,2065.0532206611,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2851,1,4.8027117269,0.0,2084.7766882167,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2861,1,7.1661258811,0.0,2100.9864249741,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2871,1,0.0208162,0.0,2125.1170139342,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2881,1,3.7761399751,0.0,2136.0785616679,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2891,1,0.0,1.1345205383,2156.4469795217,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2901,1,2.4945874063,1.1345205383,2165.9436297911,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2911,1,0.0,0.0,2182.6584930663,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2921,1,0.9837404332,0.0,2208.2714254094,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2931,1,7.4280135479,0.0,2214.2492685506,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2941,1,0.618923645,0.0,2229.3320924382,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2951,1,0.3255422197,0.5287370496,2232.8681684367,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2961,1,0.3255422197,0.0,2259.3058247054,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2971,1,1.2278073158,0.0,2273.8854236548,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2981,1,0.0,0.0,2296.2517231414,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,2991,1,4.439488374,0.0,2312.9589849473,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3001,1,0.0,3.2679186939,2323.6814677446,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3011,1,0.0,0.0,2347.1547930949,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3021,1,0.0,0.0,2363.6187704393,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3031,1,1.0192830682,2.2690410767,2375.4625438267,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3041,1,2.5766620243,0.9728187313,2385.8100296996,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3051,1,0.3075858918,0.0,2406.2276938926,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3061,1,0.9519809286,0.0,2423.7241070802,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3071,1,2.6091570423,1.7404218072,2433.5065744026,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3081,1,8.0555282925,0.0,2442.3635552326,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3091,1,7.8919157397,0.0,2453.9282332139,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3101,1,0.0,0.0,2487.1749762046,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3111,1,0.9837404332,0.0,2502.6113099127,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3121,1,3.6755567243,0.0,2523.9557894122,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3131,1,0.3745592754,0.0,2554.4191718392,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3141,1,1.5275522191,0.0,2576.486932864,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3151,1,2.3004512731,0.0,2582.8179104031,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3161,1,0.1207717324,1.1345205383,2595.026704731,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3171,1,3.351512764,0.0,2607.6081992331,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3181,1,7.7484281344,0.0,2616.0766243507,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3191,1,15.5114378246,0.0,2626.1762660306,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3201,1,18.6165027622,0.0,2635.4828922276,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3211,1,8.8502215962,1.1345205383,2655.0582945984,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3221,1,7.3913481563,0.0,2661.905067837,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3231,1,0.0,0.0,2694.6565565341,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3241,1,8.805282646,1.3523354926,2701.736546954,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3251,1,12.7256295421,0.0,2714.724544609,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3261,1,7.9430881641,0.0,2725.5259663379,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3271,1,12.5555229904,0.0252301164,2728.1701063304,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3281,1,10.7707785747,1.1345205383,2747.2216919047,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3291,1,0.0,0.0,2777.5505260473,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3301,1,3.0791407511,0.0,2794.2555170983,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3311,1,0.3255422197,0.0,2806.7471957082,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3321,1,0.0,0.0,2829.4729756649,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3331,1,0.0,0.0,2843.9248060326,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3341,1,0.0,0.0,2867.7193033161,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3351,1,2.8842479161,0.0,2889.7292463219,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3361,1,6.146838238,0.0,2900.1507647872,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3371,1,0.0,2.4703941594,2905.6700365647,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3381,1,2.5766620243,1.4764379286,2920.1202825801,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3391,1,9.7171881405,0.0,2920.9304431738,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3401,1,2.5877770393,0.0,2945.9724924084,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3411,1,0.0,0.0,2962.3120381642,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3421,1,2.5766620243,0.0,2982.5320955779,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3431,1,3.7761399751,0.0112227414,2990.6999694314,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3441,1,8.520003598,0.0,2992.7386643685,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3451,1,7.0221142307,1.1345205383,2999.5556783766,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3461,1,0.0,0.0,3023.4625387398,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3471,1,0.0,0.0,3042.9180043364,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3481,1,4.7944528547,0.0,3049.1119608722,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3491,1,2.9954064724,2.1985244825,3053.4157731657,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3501,1,0.0,1.1345205383,3062.9968568465,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3511,1,0.378079653,0.0,3066.1244394131,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3521,1,0.0,0.0,3085.5691576007,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3531,1,7.2075181774,0.0,3093.1741395725,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3541,1,11.3868755489,0.0,3100.6642322895,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3551,1,8.0618998773,0.0,3119.2653630023,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3561,1,18.6437750807,0.0,3119.7549978237,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3571,1,16.6595833215,0.0,3133.4576984455,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3581,1,5.0138542722,0.0,3157.910164191,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3591,1,0.0,0.0,3185.270078926,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3601,1,0.3255422197,0.0,3192.484781404,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3611,1,0.0,0.0,3205.9210644192,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3621,1,0.9519809286,0.0,3219.9171835634,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3631,1,0.0,0.0,3233.1355794927,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3641,1,0.6510844394,0.0,3249.9426370445,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3651,1,1.4133155999,0.0,3255.8935044494,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3661,1,3.1780306312,0.0,3277.0375961073,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3671,1,4.7622116344,0.0,3297.0440813664,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3681,1,5.9397038369,1.1345205383,3308.0056291002,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3691,1,3.3125315879,0.0,3318.3357732943,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3701,1,0.0,0.0,3331.0383226305,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3711,1,2.5766620243,0.0,3348.8427658506,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3721,1,0.0,0.0,3376.3006899368,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3731,1,0.409934016,0.0,3385.1508906229,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3741,1,2.5766620243,0.0,3407.681548518,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3751,1,0.0,0.0,3439.3418264503,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3761,1,2.5766620243,0.0,3450.9618712408,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3771,1,0.0,0.0,3457.5657104822,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3781,1,0.0,0.0,3477.9341283359,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3791,1,2.2260497026,0.0,3491.1849508694,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3801,1,2.5766620243,0.0,3520.4161024468,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3811,1,6.5274605049,0.0,3539.7535050741,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3821,1,0.0,0.0,3560.1191461634,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3831,1,2.9747999168,0.0,3587.0314648673,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3841,1,2.5766620243,0.0,3602.2279250271,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+Farm-then-strike,3847,1,3.8717714797,1.1345205383,3604.4251409322,1.0,1.0,0.0,True,data/p4j_results_v2/schedules/en_S8_s1_u/farm_1500_s0.json.gz
+p = 1,1,1,0.0,0.0,0.0,1.0,1.0,1.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,11,1,3.1034398081,0.0,10.6332202194,1.0,1.0,0.7895,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,21,1,3.2097901358,0.0,25.5050849961,1.0,1.0,0.5673,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,31,1,3.7761399751,0.0,44.3614746183,1.0,1.0,0.3731,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,41,1,2.5766620243,0.0,61.7541933617,1.0,1.0,0.2535,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,51,1,5.6216380923,0.2143546628,68.7893598529,1.0,1.0,0.2168,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,61,1,2.7486757846,0.0,82.4180625177,1.0,1.0,0.1602,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,71,1,0.3255422197,0.0,101.0738429541,1.0,1.0,0.1058,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,81,1,3.1072551992,1.1345205383,116.3067446684,1.0,1.0,0.0754,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,91,1,4.2426713554,0.0,128.5951477026,1.0,1.0,0.0574,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,101,1,0.0,0.0,143.7283226789,1.0,1.0,0.041,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,111,1,0.0,4.5380821533,149.6794853392,1.0,1.0,0.0359,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,121,1,9.8160755804,0.0,161.8003469755,1.0,1.0,0.0274,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,131,1,12.655535814,0.0582460038,163.9834671602,1.0,1.0,0.0261,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,141,1,2.5832916859,0.0,194.5451460479,1.0,1.0,0.0133,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,151,1,0.0,1.1345205383,214.1205484187,1.0,1.0,0.0086,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,161,1,6.7524194738,0.0,217.8664333956,1.0,1.0,0.0079,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,171,1,0.6980344995,3.403561615,221.1764082548,1.0,1.0,0.0073,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,181,1,0.0,0.0,235.3319694159,1.0,1.0,0.0054,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,191,1,0.0,0.0,250.2097636471,1.0,1.0,0.0038,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,201,1,0.2050509552,0.065317852,259.0625928253,1.0,1.0,0.0032,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,211,1,0.0,0.0,281.1450533037,1.0,1.0,0.0019,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,221,1,5.7367363276,0.0,293.87966051,1.0,1.0,0.0015,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,231,1,7.025872391,0.0,310.8450798254,1.0,1.0,0.001,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,241,1,6.4105422326,0.0,318.5026836409,1.0,1.0,0.0008,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,251,1,8.8528094841,0.0,325.1713026118,1.0,1.0,0.0007,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,261,1,0.0,0.0,355.2007447453,1.0,1.0,0.0004,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,271,1,0.0,0.0,374.6071602205,1.0,1.0,0.0002,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,281,1,0.0,0.0,396.2616538922,1.0,1.0,0.0001,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,291,1,1.7979725463,1.1345205383,408.3070720355,1.0,1.0,0.0001,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,301,1,0.5755712905,0.0,437.3931060499,1.0,1.0,0.0001,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,311,1,1.3087670844,0.0,454.0870501213,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,321,1,0.0648538034,0.9988776173,460.8490433585,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,331,1,0.0,0.0,476.5209754684,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,341,1,1.9005074829,0.0,484.9823421758,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,351,1,0.3255422197,0.74154419,498.3164295909,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,361,1,5.4576452621,0.0,511.7878347817,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,371,1,0.0,0.0,537.8818256792,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,381,1,0.9991221355,0.0,549.2695706158,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,391,1,2.5766620243,0.1805044536,552.9501771647,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,401,1,2.5766620243,1.4764379286,561.7726684722,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,411,1,2.5766620243,0.0,577.0122334643,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,421,1,2.5766620243,0.0,594.1036672807,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,431,1,7.509081358,0.0,600.1562268214,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,441,1,3.5775723152,1.1345205383,621.5196001693,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,451,1,0.0,0.0,632.9203632698,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,461,1,1.3818783258,0.0,652.8188391534,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,471,1,2.8591778141,0.0,660.2378542023,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,481,1,9.3276019162,0.0,669.7784825784,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,491,1,12.0257857358,0.0,679.8904444314,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,501,1,3.3514022289,0.0,699.4452549438,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,511,1,3.1997356692,0.0,703.3618060228,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,521,1,0.3255422197,0.0,716.7687733352,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,531,1,3.5286429529,0.3949405871,727.0105877777,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,541,1,0.0,0.0,751.4444397095,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,551,1,0.0648538034,0.0,770.58950379,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,561,1,1.5842926981,1.8760647283,778.3287416672,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,571,1,1.9879268419,0.0,790.6727218531,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,581,1,2.5766620243,0.0,799.5553102617,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,591,1,0.0,0.0,825.5024327019,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,601,1,0.0,0.0,850.3725964109,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,611,1,3.35728427,0.0,856.041961253,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,621,1,1.9005074829,0.0,880.5684595909,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,631,1,0.0,0.0,902.7134870911,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,641,1,2.3813848253,0.0,918.833646917,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,651,1,0.0,0.0,942.5307008643,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,661,1,0.0,0.0,960.7243246532,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,671,1,2.5766620243,0.0,978.3390437952,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,681,1,5.4537819303,0.0,987.7997155252,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,691,1,9.5294781851,0.0,1000.5343227315,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,701,1,2.5766620243,0.0,1027.8425508131,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,711,1,9.7205588025,0.0,1024.228128249,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,721,1,12.9196301151,0.0,1031.8679169705,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,731,1,7.0678370207,0.0,1059.3998736492,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,741,1,2.7720988273,0.4554272198,1075.6605754179,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,751,1,0.0,0.0,1093.1088132276,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,761,1,0.0,0.0,1118.0741274577,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,771,1,2.398196055,0.0,1131.7502494241,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,781,1,0.0,0.0,1145.1243115664,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,791,1,5.4940042392,0.0,1153.3512022678,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,801,1,17.3778923301,0.0,1155.8457638219,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,811,1,13.2253388938,1.1345205383,1173.3125151577,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,821,1,14.3002961597,2.2690410767,1181.4625739172,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,831,1,0.2607347104,2.9026685851,1201.0076730146,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,841,1,1.0664798831,0.0,1220.3352311924,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,851,1,6.5188330462,0.0,1223.9115561665,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,861,1,0.0,0.0,1241.9761568912,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,871,1,0.0,1.1345205383,1262.4471698404,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,881,1,0.4425648739,0.0,1280.9148570186,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,891,1,0.8385125049,0.0,1298.335606794,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,901,1,0.0,0.0,1317.4854888289,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,911,1,0.0,0.0,1344.5475035374,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,921,1,7.304782928,0.0,1361.2519659937,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,931,1,11.859037335,0.0,1370.5213639286,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,941,1,9.620191245,0.0,1390.9762127742,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,951,1,12.3334013788,1.1345205383,1398.6283998951,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,961,1,5.733880887,0.0,1422.5068019952,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,971,1,0.1371833364,0.0,1436.4133222359,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,981,1,1.9291268827,1.1345205383,1443.8243348411,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,991,1,2.823908184,0.0,1452.6610190679,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1001,1,2.5766620243,0.0,1470.7965064454,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1011,1,3.9585403501,0.0,1493.0554903716,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1021,1,5.9281747883,0.0,1510.3124266298,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1031,1,0.0,0.0,1531.3793397556,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1041,1,2.902204244,0.0,1541.161807078,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1051,1,3.5286429529,0.0,1556.929282433,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1061,1,0.0,1.1345205383,1570.7807819027,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1071,1,2.5766620243,0.0,1596.7721777048,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1081,1,0.406091408,0.0,1612.1733546402,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1091,1,4.5433265486,1.1345205383,1613.3183405785,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1101,1,1.6011658851,0.0,1632.9104840159,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1111,1,0.0648538034,0.0,1647.766783429,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1121,1,8.0917649883,0.0,1654.755329973,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1131,1,2.3076027896,0.9833874811,1664.834813887,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1141,1,0.0344972366,0.0,1677.4245018481,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1151,1,7.9506094125,1.1345205383,1684.1035133989,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1161,1,0.0,0.0,1708.2863463656,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1171,1,0.2712269147,0.0,1723.4606487643,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1181,1,0.3255422197,0.1974347843,1736.3437552478,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1191,1,0.5868666534,0.0,1759.7473906728,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1201,1,2.5766620243,0.0,1766.6539816124,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1211,1,2.5766620243,0.190784333,1791.6944464947,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1221,1,0.2821314259,0.0,1807.1111677691,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1231,1,0.0,0.0,1824.7295080273,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1241,1,6.4270084586,0.0,1829.8176858793,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1251,1,4.6475187491,0.0,1841.2612282575,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1261,1,7.980884503,0.0,1853.1033708251,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1271,1,5.1753354125,0.0,1872.822539746,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1281,1,0.0,0.0,1898.290552844,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1291,1,4.006065921,1.1345205383,1907.0974778404,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1301,1,0.5731101272,0.0,1924.3297531702,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1311,1,0.2050509552,0.0,1946.7863784729,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1321,1,3.7761399751,0.0,1967.8428907799,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1331,1,8.8698160602,0.0,1977.564438176,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1341,1,7.0127935239,1.1345205383,1995.7430462204,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1351,1,5.9800343507,0.0,2012.1094194195,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1361,1,5.0407011899,0.0,2028.0948989853,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1371,1,5.1234219621,2.772660274,2040.7475725593,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1381,1,3.1248604244,0.0,2062.3869185107,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1391,1,10.6199407473,0.0,2065.3324609963,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1401,1,8.449370131,0.0,2080.7336379317,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1411,1,10.3189057788,0.0,2088.6625465408,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1421,1,13.8007202534,0.0,2104.3019662047,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1431,1,1.2064646498,0.0,2130.2949928267,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1441,1,2.0811923897,0.0,2142.4986158594,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1451,1,0.3255422197,0.0,2165.9750871494,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1461,1,0.0,1.1345205383,2185.2492045933,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1471,1,0.0,2.1449386406,2202.8180032776,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1481,1,0.6503856626,0.0,2223.2604537238,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1491,1,0.0,1.1345205383,2239.4832086451,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1501,1,2.5339970546,2.1449386406,2248.8373900143,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1511,1,2.5813562766,0.0,2255.7404892891,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1521,1,0.0,0.0,2275.9149377763,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1531,1,5.808980459,0.0,2284.3093649367,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1541,1,3.0968784986,0.0,2293.6239617783,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1551,1,0.4491178378,0.0,2312.481577986,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1561,1,0.0,0.0,2331.632612716,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1571,1,6.2198039316,0.0,2345.4852581303,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1581,1,0.4655809967,0.74154419,2358.2768861026,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1591,1,2.5452529907,0.4663086967,2358.2076348569,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1601,1,4.1810426368,2.1333981556,2365.0436606864,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1611,1,0.0,0.0,2401.1759252436,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1621,1,3.7621887344,1.1345205383,2410.2952805838,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1631,1,0.0,0.0,2435.0307640327,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1641,1,0.3255422197,0.0,2456.9224010842,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1651,1,0.0,0.0,2480.1320671425,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1661,1,9.0568550329,0.0,2484.8847034776,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1671,1,8.2405451851,0.0,2501.1771923566,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1681,1,9.2276989684,0.0,2509.9822377454,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1691,1,9.9583781801,0.0,2526.8607105445,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1701,1,11.1749185707,0.0,2543.7267849441,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1711,1,7.5451061169,0.0,2565.2581887103,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1721,1,12.6022002675,0.0,2570.8479473705,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1731,1,13.3974924079,1.1345205383,2576.5773790143,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1741,1,13.9206017879,1.1345205383,2581.3585778525,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1751,1,17.4200214877,0.0,2598.7939391381,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1761,1,12.2608176559,0.0,2616.5231970707,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1771,1,3.7813840414,1.0104181023,2630.899445129,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1781,1,8.148206061,0.0,2642.2165741726,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1791,1,14.9584184805,0.0,2643.0396833256,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1801,1,14.8759917592,0.0,2657.6050673837,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1811,1,12.8534058777,0.0,2670.877008287,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1821,1,13.5748768103,4.5380821533,2675.4815794373,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1831,1,10.1359368554,2.9026685851,2687.0852344736,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1841,1,0.3061366802,1.8760647283,2703.8789071006,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1851,1,7.3549843752,1.1345205383,2711.4554308093,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1861,1,4.9074422735,0.0,2727.8690091576,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1871,1,0.0,0.0,2742.6268666146,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1881,1,0.0,0.0,2765.8365326729,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1891,1,3.3299113796,0.0,2781.8069964942,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1901,1,0.0,0.0,2813.4230010646,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1911,1,0.0,0.0,2828.8241779999,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1921,1,2.4978271167,0.0,2841.8619894873,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1931,1,0.0,0.0,2862.3016631691,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1941,1,0.0,0.0,2885.0709171334,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1951,1,0.0,0.0,2906.6659897229,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1961,1,2.902204244,0.0,2924.5433128403,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1971,1,6.4719341364,0.0,2929.0200808118,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1981,1,8.723515869,0.0,2930.4688562332,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,1991,1,0.0,0.0,2956.778982881,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2001,1,1.9005074829,0.0,2969.2444354333,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2011,1,10.5321593709,0.0,2973.1905095269,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2021,1,11.1235958469,0.0,2984.555212895,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2031,1,12.9153291584,0.0,2994.880880324,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2041,1,11.2772473214,0.0,3008.9101068302,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2051,1,5.0628589694,0.0,3029.7041932922,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2061,1,2.7797221664,1.1345205383,3038.3632013761,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2071,1,1.6982923242,0.0,3058.2774923586,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2081,1,3.1210216861,0.0,3067.5050384439,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2091,1,0.0,0.0,3099.1653163763,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2101,1,0.0,0.0,3116.5723004635,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2111,1,0.583412279,0.0,3137.7132461817,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2121,1,0.0,0.0,3154.0812502006,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2131,1,0.9837404332,0.0,3179.4693012517,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2141,1,12.9534862725,0.0,3179.8389992988,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2151,1,7.4568753223,0.0,3201.7198889412,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2161,1,4.070461408,0.0,3216.0963511521,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2171,1,9.1383765227,1.1345205383,3220.3202620085,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2181,1,8.7095096562,1.1345205383,3232.8937076396,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2191,1,2.5766620243,0.0,3252.6896926678,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2201,1,0.3981378926,0.0,3272.2397827152,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2211,1,0.3981378926,0.0,3287.064079918,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2221,1,0.3981378926,0.0,3306.3133068687,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2231,1,3.7761399751,0.0,3329.0529498748,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2241,1,5.6959626785,0.0,3340.9069622472,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2251,1,2.7447396946,0.0,3362.1206395905,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2261,1,0.0,0.0,3383.8433243435,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2271,1,0.0,0.0,3400.6353661508,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2281,1,0.0,1.1345205383,3418.8091562407,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2291,1,0.1170226542,0.0,3448.7221662246,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2301,1,1.0151155738,1.1345205383,3463.9325005809,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2311,1,0.0,0.0,3489.277430965,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2321,1,0.0,0.0,3508.8778158068,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2331,1,2.5766620243,0.0,3518.1146777468,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2341,1,0.3255422197,0.0,3535.6499663129,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2351,1,0.0,0.0,3546.6250608052,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2361,1,0.0,1.4870066784,3558.5634719536,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2371,1,2.5766620243,0.0,3571.9200881771,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2381,1,0.0,0.0,3592.4948929491,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2391,1,2.9904711247,0.2936743569,3599.7372803102,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2401,1,0.0,0.0,3625.63840119,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2411,1,0.0,0.0,3648.472749729,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2421,1,2.5766620243,0.0,3669.7367781611,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2431,1,0.0,0.0,3692.5730196179,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2441,1,0.0,1.1345205383,3704.4394260537,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2451,1,8.6514473749,0.0,3704.8344364243,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2461,1,3.6138863935,0.0,3726.6234783803,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2471,1,4.7038218468,0.0,3742.0291526752,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2481,1,4.4408105301,0.0,3756.9319293773,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2491,1,0.0,1.1345205383,3773.7224560647,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2501,1,2.8831028179,0.0,3790.9290498958,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2511,1,4.2163665234,0.0,3800.060621169,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2521,1,0.0,2.772660274,3812.8633685455,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2531,1,4.7038218468,0.0,3833.2770899688,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2541,1,7.9246214139,0.0,3838.377063685,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2551,1,7.4567063594,0.0,3845.0459826502,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2561,1,2.146859407,0.0,3872.7395051383,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2571,1,3.0958081849,0.0,3888.2228144307,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2581,1,4.0931244228,0.0,3899.8709876317,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2591,1,13.3082592714,0.0,3900.7015110598,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2601,1,3.2801635091,0.0,3928.2481368928,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2611,1,6.2334424782,0.0,3939.5771357412,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2621,1,0.0,1.1345205383,3956.4357243714,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2631,1,3.6984800291,1.1345205383,3978.2690396895,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2641,1,0.1799808532,0.0,3991.6803056366,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2651,1,5.9951481718,0.0,4009.1312112613,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2661,1,2.5766620243,0.0,4026.5979625971,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2671,1,2.5766620243,0.0,4043.3857057696,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2681,1,8.2324647996,0.0,4050.2489752719,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2691,1,12.602942615,0.0,4046.5482734211,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2701,1,5.4299964586,0.2147250039,4064.9522408823,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2711,1,4.9952420951,1.1345205383,4074.0780449967,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2721,1,0.0,0.0,4096.792359383,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2731,1,0.0,2.9026685851,4110.9979763775,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2741,1,0.0,0.0,4127.2666354806,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2751,1,0.0,0.0,4150.4319307984,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2761,1,1.5709358427,0.0,4160.8091759017,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2771,1,0.0,0.0,4176.4465144307,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2781,1,0.0,0.0,4199.2706254452,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2791,1,0.0,0.0,4217.8020222005,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2801,1,6.4446503736,0.0,4234.8620659667,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2811,1,1.9630054847,0.0,4248.2983489819,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2821,1,6.1871181995,0.0,4258.955465849,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2831,1,8.4870276877,0.0,4271.3226219406,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2841,1,0.0,0.0,4308.8457513697,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2851,1,4.8027117269,0.0,4328.5692189253,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2861,1,7.1661258811,0.0,4344.7789556827,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2871,1,0.0208162,0.0,4368.9095446428,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2881,1,3.7761399751,0.0,4379.8710923765,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2891,1,0.0,1.1345205383,4400.2395102303,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2901,1,2.4945874063,1.1345205383,4409.7361604998,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2911,1,0.0,0.0,4426.4510237749,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2921,1,0.9837404332,0.0,4452.0639561181,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2931,1,7.4280135479,0.0,4458.0417992592,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2941,1,0.618923645,0.0,4473.1246231468,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2951,1,0.3255422197,0.5287370496,4476.6606991453,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2961,1,0.3255422197,0.0,4503.098355414,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2971,1,1.2278073158,0.0,4517.6779543634,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2981,1,0.0,0.0,4540.0442538501,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,2991,1,4.439488374,0.0,4556.7515156559,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3001,1,0.0,3.2679186939,4567.4739984532,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3011,1,0.0,0.0,4590.9473238035,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3021,1,0.0,0.0,4607.4113011479,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3031,1,1.0192830682,2.2690410767,4619.2550745353,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3041,1,2.5766620243,0.9728187313,4629.6025604082,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3051,1,0.3075858918,0.0,4650.0202246012,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3061,1,0.9519809286,0.0,4667.5166377888,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3071,1,2.6091570423,1.7404218072,4677.2991051112,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3081,1,8.0555282925,0.0,4686.1560859412,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3091,1,7.8919157397,0.0,4697.7207639225,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3101,1,0.0,0.0,4730.9675069132,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3111,1,0.9837404332,0.0,4746.4038406213,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3121,1,3.6755567243,0.0,4767.7483201208,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3131,1,0.3745592754,0.0,4798.2117025478,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3141,1,1.5275522191,0.0,4820.2794635726,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3151,1,2.3004512731,0.0,4826.6104411117,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3161,1,0.1207717324,1.1345205383,4838.8192354396,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3171,1,3.351512764,0.0,4851.4007299418,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3181,1,7.7484281344,0.0,4859.8691550593,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3191,1,15.5114378246,0.0,4869.9687967392,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3201,1,18.6165027622,0.0,4879.2754229362,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3211,1,8.8502215962,1.1345205383,4898.8508253071,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3221,1,7.3913481563,0.0,4905.6975985456,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3231,1,0.0,0.0,4938.4490872427,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3241,1,8.805282646,1.3523354926,4945.5290776626,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3251,1,12.7256295421,0.0,4958.5170753177,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3261,1,7.9430881641,0.0,4969.3184970465,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3271,1,12.5555229904,0.0252301164,4971.962637039,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3281,1,10.7707785747,1.1345205383,4991.0142226133,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3291,1,0.0,0.0,5021.343056756,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3301,1,3.0791407511,0.0,5038.0480478069,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3311,1,0.3255422197,0.0,5050.5397264168,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3321,1,0.0,0.0,5073.2655063735,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3331,1,0.0,0.0,5087.7173367413,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3341,1,0.0,0.0,5111.5118340247,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3351,1,2.8842479161,0.0,5133.5217770306,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3361,1,6.146838238,0.0,5143.9432954959,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3371,1,0.0,2.4703941594,5149.4625672733,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3381,1,2.5766620243,1.4764379286,5163.9128132887,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3391,1,9.7171881405,0.0,5164.7229738824,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3401,1,2.5877770393,0.0,5189.765023117,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3411,1,0.0,0.0,5206.1045688728,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3421,1,2.5766620243,0.0,5226.3246262865,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3431,1,3.7761399751,0.0112227414,5234.4925001401,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3441,1,8.520003598,0.0,5236.5311950771,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3451,1,7.0221142307,1.1345205383,5243.3482090853,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3461,1,0.0,0.0,5267.2550694484,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3471,1,0.0,0.0,5286.710535045,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3481,1,4.7944528547,0.0,5292.9044915808,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3491,1,2.9954064724,2.1985244825,5297.2083038744,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3501,1,0.0,1.1345205383,5306.7893875551,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3511,1,0.378079653,0.0,5309.9169701217,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3521,1,0.0,0.0,5329.3616883093,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3531,1,7.2075181774,0.0,5336.9666702812,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3541,1,11.3868755489,0.0,5344.4567629981,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3551,1,8.0618998773,0.0,5363.057893711,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3561,1,18.6437750807,0.0,5363.5475285323,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3571,1,16.6595833215,0.0,5377.2502291542,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3581,1,5.0138542722,0.0,5401.7026948996,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3591,1,0.0,0.0,5429.0626096346,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3601,1,0.3255422197,0.0,5436.2773121126,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3611,1,0.0,0.0,5449.7135951278,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3621,1,0.9519809286,0.0,5463.709714272,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3631,1,0.0,0.0,5476.9281102014,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3641,1,0.6510844394,0.0,5493.7351677531,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3651,1,1.4133155999,0.0,5499.686035158,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3661,1,3.1780306312,0.0,5520.830126816,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3671,1,4.7622116344,0.0,5540.8366120751,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3681,1,5.9397038369,1.1345205383,5551.7981598088,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3691,1,3.3125315879,0.0,5562.1283040029,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3701,1,0.0,0.0,5574.8308533391,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3711,1,2.5766620243,0.0,5592.6352965592,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3721,1,0.0,0.0,5620.0932206455,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3731,1,0.409934016,0.0,5628.9434213315,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3741,1,2.5766620243,0.0,5651.4740792266,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3751,1,0.0,0.0,5683.134357159,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3761,1,2.5766620243,0.0,5694.7544019494,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3771,1,0.0,0.0,5701.3582411908,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3781,1,0.0,0.0,5721.7266590446,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3791,1,2.2260497026,0.0,5734.9774815781,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3801,1,2.5766620243,0.0,5764.2086331555,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3811,1,6.5274605049,0.0,5783.5460357827,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3821,1,0.0,0.0,5803.9116768721,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3831,1,2.9747999168,0.0,5830.823995576,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3841,1,2.5766620243,0.0,5846.0204557357,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz
+p = 1,3847,1,3.8717714797,1.1345205383,5848.2176716408,1.0,1.0,0.0,True,data/p4j_results_v2/matrix/en_S8_s1_u/p1_s0.json.gz

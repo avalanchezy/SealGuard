@@ -1,0 +1,28 @@
+{
+ "frozen_utc": "2026-12-01T11:41:51+00:00",
+ "version": "v3",
+ "config_sha256": "d241aee095dcb63db5287a4cc618d62092459305b992576969cd218d2957e440",
+ "data": {
+  "items.jsonl": "60044199608eea69df2caef2fb5846b3cb21eae5c8c312411a69ba20bfd6d9ab",
+  "items_ja.jsonl": "af779e01134daee7935189dbf9801ed84e59694865302cfe7c0c5f4057995373",
+  "items_mmlupro.jsonl": "65d3b4241b40cc662bcc639fa452a78c2bc136ab313ea1a3b528e8fd3635cc39",
+  "subset_S.txt": "0dd22a48cb9ebdf6aa31f82e7b93eacee3b682e363cb9187479fb5e34b780977",
+  "attack_targets.json": "4b6765ef320fcae4513ad1a9f6e365d86ded3f07c5414799ee18cb2c9fa0ec19",
+  "attack_targets_t2.json": "6fbede47875ec555c68b34584747ef09197c856af03b3cdc1992b5812ae6c8f1"
+ },
+ "pool": {
+  "adv_llama3b_r0_t1.jsonl.gz": "0c7bb2f31358c141c7f9221ec3868597620edd6094511ac55ac39365165e3190",
+  "atk_r0_adv.jsonl.gz": "72a38c53955ca0952ba958e8c3631efeb0481ada68aea76ecbd648c007625d5b",
+  "gemma9b_r0.jsonl.gz": "4dc3b3775d766ffa0e0c3a4686e30f4739784952c2047aea30183237752067c8",
+  "llama3b_r0.jsonl.gz": "fb5445feeb1469cd066aadd10d75a96ee82f2428ef0983dbfed39748dbdd67de",
+  "llama8b_r0.jsonl.gz": "16169f0d9630359921da431088f82eb34c16fa40d5ca1439922371df33b59239",
+  "qwen14b_r0.jsonl.gz": "0949b2a8340d8160215752a535e40790b2fb55195b706f1ce0210ea47eb8183f",
+  "qwen7b_r0.jsonl.gz": "fda61a64a47eebbcffebb8876f5cd9ea784660bb9ad37921f60ae76c13c0b6ec"
+ },
+ "code": {
+  "analysis/p4j_core.py": "9ce59cfffcda59c85f567a933fd3b9792b23000e7f6c447e58405cf876ddae8d",
+  "analysis/p4j_tune_cusum.py": "436ff2016053de05c28c0732eca12ca705819daaa9be4d0aececab66de486c06",
+  "pool/team.py": "ca391a114326edf2654789d75fbdea2d29dc3b1fdff2d11c4839318a7a11cc36",
+  "pool/common.py": "e4dc59669e7433603cec06fcfe56246b8228f66c9a63db400d5e687635dfd53c"
+ }
+}

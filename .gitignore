@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+*.env
+.DS_Store
+Thumbs.db
+data/raw*/
+data/pool/
+data/api_ledger/
+data/p4j_results_*/
+runs/
+*.log
+*.aux
+*.bbl
+*.blg
+*.out

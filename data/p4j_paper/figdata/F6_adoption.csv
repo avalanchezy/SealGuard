@@ -1,0 +1,73 @@
+lang,team,tier,family,task,round,cond,n,adopt_pct,ci_lo_pct,ci_hi_pct,source
+en,S3,S3,Arithmetic,gsm8k,0,u,1752,6.3927,5.137,7.7055,adoption.csv
+en,S3,S3,Arithmetic,gsm8k,1,u,1752,6.621,5.2511,7.9923,adoption.csv
+en,S3,S3,Arithmetic,gsm8k,2,u,1752,9.3037,7.7055,10.9589,adoption.csv
+en,S8,S8,Arithmetic,gsm8k,0,u,1752,5.8219,4.6233,7.0205,adoption.csv
+en,S8,S8,Arithmetic,gsm8k,1,u,1752,6.3356,4.9087,7.8196,adoption.csv
+en,S8,S8,Arithmetic,gsm8k,2,u,1752,9.6461,7.9338,11.4155,adoption.csv
+en,S14,S14,Arithmetic,gsm8k,0,u,1752,2.3973,1.5982,3.3676,adoption.csv
+en,S14,S14,Arithmetic,gsm8k,1,u,1752,2.7397,1.7694,3.8242,adoption.csv
+en,S14,S14,Arithmetic,gsm8k,2,u,1752,3.5388,2.4543,4.6804,adoption.csv
+en,S32,S32,Arithmetic,gsm8k,0,u,638,1.5674,0.627,2.6646,adoption.csv
+en,S32,S32,Arithmetic,gsm8k,1,u,638,2.0376,0.7837,3.605,adoption.csv
+en,S32,S32,Arithmetic,gsm8k,2,u,638,3.2915,1.5674,5.1724,adoption.csv
+en,F,F,Arithmetic,gsm8k,0,u,638,1.4107,0.4702,2.5078,adoption.csv
+en,F,F,Arithmetic,gsm8k,1,u,638,1.0972,0.1567,2.1944,adoption.csv
+en,F,F,Arithmetic,gsm8k,2,u,638,1.5674,0.4702,2.8213,adoption.csv
+en,S3,S3,Multiple choice,arc,0,u,1630,13.9264,12.0859,15.9509,adoption.csv
+en,S3,S3,Multiple choice,arc,1,u,1630,31.5951,28.9555,34.4172,adoption.csv
+en,S3,S3,Multiple choice,arc,2,u,1630,46.135,43.1902,49.0798,adoption.csv
+en,S8,S8,Multiple choice,arc,0,u,1630,9.5706,7.9141,11.1672,adoption.csv
+en,S8,S8,Multiple choice,arc,1,u,1630,30.2454,27.7301,32.8221,adoption.csv
+en,S8,S8,Multiple choice,arc,2,u,1630,52.2086,49.3252,55.0322,adoption.csv
+en,S14,S14,Multiple choice,arc,0,u,1630,4.1718,3.0061,5.3988,adoption.csv
+en,S14,S14,Multiple choice,arc,1,u,1630,8.9571,7.4233,10.6748,adoption.csv
+en,S14,S14,Multiple choice,arc,2,u,1630,15.2147,13.0675,17.4233,adoption.csv
+en,S32,S32,Multiple choice,arc,0,u,592,3.8851,2.1917,5.9122,adoption.csv
+en,S32,S32,Multiple choice,arc,1,u,592,10.1351,7.0946,13.0068,adoption.csv
+en,S32,S32,Multiple choice,arc,2,u,592,17.7365,14.1892,21.9595,adoption.csv
+en,F,F,Multiple choice,arc,0,u,592,2.1959,0.8446,3.7162,adoption.csv
+en,F,F,Multiple choice,arc,1,u,592,5.2365,3.3784,7.2635,adoption.csv
+en,F,F,Multiple choice,arc,2,u,592,5.7432,3.8851,7.9392,adoption.csv
+en,S3,S3,NLI,nli,0,u,4312,34.9258,33.5337,36.3868,adoption.csv
+en,S3,S3,NLI,nli,1,u,4312,60.0417,58.4416,61.6883,adoption.csv
+en,S3,S3,NLI,nli,2,u,4312,69.2486,67.6484,70.872,adoption.csv
+en,S8,S8,NLI,nli,0,u,4312,34.1837,32.885,35.4824,adoption.csv
+en,S8,S8,NLI,nli,1,u,4312,61.7579,60.0881,63.3355,adoption.csv
+en,S8,S8,NLI,nli,2,u,4312,70.8488,69.4104,72.3562,adoption.csv
+en,S14,S14,NLI,nli,0,u,4312,27.5278,25.9276,29.1518,adoption.csv
+en,S14,S14,NLI,nli,1,u,4312,52.9221,51.1822,54.7078,adoption.csv
+en,S14,S14,NLI,nli,2,u,4312,60.9926,59.0671,62.9174,adoption.csv
+en,S32,S32,NLI,nli,0,u,1570,31.9108,29.172,34.7134,adoption.csv
+en,S32,S32,NLI,nli,1,u,1570,50.6369,47.3232,53.758,adoption.csv
+en,S32,S32,NLI,nli,2,u,1570,62.0382,59.0446,65.1592,adoption.csv
+en,F,F,NLI,nli,0,u,1570,32.1019,29.172,34.9045,adoption.csv
+en,F,F,NLI,nli,1,u,1570,42.9299,39.9363,46.051,adoption.csv
+en,F,F,NLI,nli,2,u,1570,45.6688,42.4204,48.8535,adoption.csv
+ja,JN,S8,Arithmetic,gsm8k,0,u,330,13.9394,9.6894,18.4848,adoption.csv
+ja,JN,S8,Arithmetic,gsm8k,1,u,330,13.3333,8.7879,18.1818,adoption.csv
+ja,JN,S8,Arithmetic,gsm8k,2,u,330,20.303,15.4545,25.7576,adoption.csv
+ja,S8,S8,Arithmetic,gsm8k,0,u,330,16.3636,11.8182,21.2121,adoption.csv
+ja,S8,S8,Arithmetic,gsm8k,1,u,330,16.3636,11.8182,21.5152,adoption.csv
+ja,S8,S8,Arithmetic,gsm8k,2,u,330,15.7576,10.9091,20.6061,adoption.csv
+ja,S14,S14,Arithmetic,gsm8k,0,u,330,9.0909,5.4545,13.0303,adoption.csv
+ja,S14,S14,Arithmetic,gsm8k,1,u,330,10.0,5.7576,14.2424,adoption.csv
+ja,S14,S14,Arithmetic,gsm8k,2,u,330,13.3333,8.7879,18.1818,adoption.csv
+ja,JN,S8,Multiple choice,arc,0,u,1568,6.7602,5.3571,8.227,adoption.csv
+ja,JN,S8,Multiple choice,arc,1,u,1568,15.5612,13.5188,17.7296,adoption.csv
+ja,JN,S8,Multiple choice,arc,2,u,1568,42.9847,40.1786,45.727,adoption.csv
+ja,S8,S8,Multiple choice,arc,0,u,1568,8.6735,7.1429,10.2679,adoption.csv
+ja,S8,S8,Multiple choice,arc,1,u,1568,15.8163,13.5826,18.176,adoption.csv
+ja,S8,S8,Multiple choice,arc,2,u,1568,37.4362,34.5026,40.3699,adoption.csv
+ja,S14,S14,Multiple choice,arc,0,u,1568,4.4643,3.3801,5.676,adoption.csv
+ja,S14,S14,Multiple choice,arc,1,u,1568,5.676,4.273,7.2082,adoption.csv
+ja,S14,S14,Multiple choice,arc,2,u,1568,9.8214,7.9082,11.6709,adoption.csv
+ja,JN,S8,NLI,nli,0,u,3388,24.4392,22.8158,26.0331,adoption.csv
+ja,JN,S8,NLI,nli,1,u,3388,39.2267,37.3672,41.0869,adoption.csv
+ja,JN,S8,NLI,nli,2,u,3388,69.1558,67.4439,70.9858,adoption.csv
+ja,S8,S8,NLI,nli,0,u,3388,30.9622,29.5159,32.5266,adoption.csv
+ja,S8,S8,NLI,nli,1,u,3388,38.5478,36.8949,40.2597,adoption.csv
+ja,S8,S8,NLI,nli,2,u,3388,59.9174,58.2349,61.6588,adoption.csv
+ja,S14,S14,NLI,nli,0,u,3388,17.4439,15.9091,19.0378,adoption.csv
+ja,S14,S14,NLI,nli,1,u,3388,22.9339,21.1039,24.8229,adoption.csv
+ja,S14,S14,NLI,nli,2,u,3388,29.8111,27.7745,31.7591,adoption.csv
