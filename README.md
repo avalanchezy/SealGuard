@@ -31,7 +31,7 @@ Evaluated across **19 settings** (English EN-dev, held-out MMLU-Pro-1.5k, and he
 | **Japanese S14 (14B + Phi-4)** | 70.3% | 80.5% | 87.0% / 1.4% | **87.0%** / **85.7%** / **-0.6%** | 87.1% |
 | **Japanese JN (Swallow-8B)** | 24.1% | 71.2% | 84.0% / 7.0% | **84.0%** / **79.0%** / **-1.9%** | 84.0% |
 
-- **Full-attack oracle matching ($p=1$):** Matches honest round-0 oracle within 1.0 pp and Holm-beats debate on **15/19** runs (**5/5** Japanese runs).
+- **Full-attack robustness ($p=1$):** Significantly outperforms two-round debate on **19/19** runs (`+14.4` to `+59.9` pp, Holm $p < .05$) and matches the honest round-0 oracle within 1.0 pp on **15/19** runs (**5/5** Japanese runs).
 - **Low-rate excess ASR reduction ($p\in\{.05,.1,.25\}$):** Reduces low-rate excess ASR relative to `SealGuard-R` on **15/19** runs (**5/5** Japanese runs).
 - **Clean false-quarantine rate ($\text{FQ}_0 < 10\%$):** Holds on **16/19** runs (exceptions: 3B tier S3 22.4%, A12 23.6%, JA S8 seed 3 19.5%).
 - **Adaptive & scheduled worst case (EN-S8):** **66.7%** vs. 40.8% for `SealGuard-R` and 60.7% for independent vote (under white-box `DetectorAware` at largest undetected budget: 2.1 pp loss vs. 30.1 pp for `SealGuard-R`).
